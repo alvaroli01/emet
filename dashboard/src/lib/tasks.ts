@@ -95,10 +95,7 @@ export const getsTasks = (p: { is_coach?: boolean; role_title?: string | null })
 export function assignable<P extends { id: string; group_id: string | null; is_guest?: boolean; is_coach?: boolean; role_title?: string | null }>(v: Viewer, board: TaskBoard, everyone: P[], project?: ProjectInfo): P[] {
   const allPeople = everyone.filter(getsTasks);
   if (board.project_id) return allPeople.filter((p) => project?.memberIds.includes(p.id) && (v.isLeader || v.isCoach || project.memberIds.includes(v.meId) || p.id === v.meId));
-  const people = allPeople.filter((p) => !p.is_guest); // Ollin guests only get tasks in their project
-  if (v.isLeader || v.isCoach) return people;
-  if (board.group_id) return people.filter((p) => p.group_id === board.group_id || p.id === v.meId);
-  return people.filter((p) => p.id === v.meId || (!!v.myGroupId && p.group_id === v.myGroupId));
+  return allPeople.filter((p) => !p.is_guest); // anyone can give a task to anyone; Ollin guests only get tasks in their project
 }
 
 /** You only see tasks given to you. A task nobody has been given yet stays visible to whoever created it, so they can give it out. */

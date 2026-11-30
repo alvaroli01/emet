@@ -63,9 +63,10 @@ test("permissions match the database rules", () => {
   assert.equal(canAdd(member, proj, { ...p, memberIds: ["u2"] }), false);
   assert.equal(canAdd(member, board()), true);
   assert.equal(canAdd({ ...member, isGuest: true }, board()), false);
-  // Assign: project → its members; EMET → me + my group; leaders anyone (but project tasks stay in the project)
+  // Assign: project → its members; EMET → anyone, not just my group (but project tasks stay in the project)
   assert.deepEqual(assignable(member, proj, people, p).map((x) => x.id), ["u1", "u2"]);
-  assert.deepEqual(assignable(member, board(), people).map((x) => x.id), ["u1", "u3"]);
+  assert.deepEqual(assignable(member, board(), people).map((x) => x.id), ["u1", "u2", "u3", "u4"]);
+  assert.deepEqual(assignable(member, board({ group_id: "g2" }), people).map((x) => x.id), ["u1", "u2", "u3", "u4"]);
   assert.deepEqual(assignable(leader, board(), people).map((x) => x.id), ["u1", "u2", "u3", "u4"]);
   assert.deepEqual(assignable(leader, proj, people, p).map((x) => x.id), ["u1", "u2"]);
   // Ollin guests: only in their project, never on EMET boards
