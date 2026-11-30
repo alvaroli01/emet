@@ -107,3 +107,23 @@ export function OfficeAdmin({ people, fines, away, today }: { people: Person[]; 
     </>
   );
 }
+
+/** One tap next to someone who is checked in: check them out now (Alvaro, 2026-11-30: leaders check people out). */
+export function LeaderCheckOut({ id, name }: { id: string; name: string }) {
+  const t = useTranslations("officeAdmin");
+  const router = useRouter();
+  const toast = useToast();
+  const [busy, setBusy] = useState(false);
+  async function out() {
+    setBusy(true);
+    const { error } = await createClient().rpc("office_leader_set", { p_user: id, p_action: "out", p_time: null });
+    setBusy(false);
+    if (error) { toast("error", error.message.replace(/^emet: /, "")); return; }
+    toast("ok", t("checkedOut", { name })); router.refresh();
+  }
+  return (
+    <button onClick={out} disabled={busy} className="flex items-center gap-1 rounded-lg bg-surface-2 px-2.5 py-1 text-xs font-medium hover:bg-line disabled:opacity-60">
+      <LogOut size={12} /> {t("out")}
+    </button>
+  );
+}

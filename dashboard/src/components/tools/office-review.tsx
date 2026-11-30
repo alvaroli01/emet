@@ -5,7 +5,7 @@ import { officeStatus, hm, madridMidnight, madridDay, type Visit } from "@/lib/o
 import { weekStart } from "@/lib/metrics";
 import { Avatar } from "@/components/ui";
 import type { Member } from "@/lib/boards";
-import { OfficeAdmin } from "@/components/tools/office-admin";
+import { OfficeAdmin, LeaderCheckOut } from "@/components/tools/office-admin";
 
 /** Team Leaders → Office: everyone's office status and hours, and who has phone alerts off (they miss the 9:00 check-in tap). */
 export async function OfficeReview({ people }: { people: Member[] }) {
@@ -39,6 +39,7 @@ export async function OfficeReview({ people }: { people: Member[] }) {
                 {awayNow.has(p.id) ? t("away", { reason: awayNow.get(p.id)!.reason, to: awayNow.get(p.id)!.to_day }) : s.inNow ? t("inSince", { time: s.since ?? "" }) : s.paused ? t("pausedSince", { time: s.since ?? "" }) : t("out")}
               </span>
               <span className="whitespace-nowrap text-right text-xs tabular-nums text-muted sm:w-48">{t("hours", { today: hm(s.todayMs), week: hm(s.weekMs) })}</span>
+              {s.inNow && <LeaderCheckOut id={p.id} name={p.full_name} />}
               <span className={`w-40 text-right text-xs ${ph.has_push ? "text-muted" : "font-medium text-bad-text"}`}>{ph.has_push ? t("pushOn") : t("pushOff")}</span>
             </li>
           ))}
