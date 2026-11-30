@@ -152,6 +152,7 @@ function Profile({ r, n, total, onPrev, onNext, onClose }: { r: SlackerRow; n: n
                     <span className="text-xs text-muted">{day(f.at)}</span>
                     <span className="min-w-0 break-words">{f.title}</span>
                     {f.detail && k !== "file" && k !== "task" && <span className="text-xs text-muted">{["sale", "strike"].includes(k) ? `€${f.detail}` : f.detail}</span>}
+                    {f.detail && k === "task" && <span className="basis-full whitespace-pre-wrap break-words pl-1 text-sm text-muted line-clamp-4">{f.detail}</span>}
                     {f.path && f.bucket && <ProofChip p={{ id: f.path, bucket: f.bucket, path: f.path, name: t("openFile"), link: null }} />}
                     {f.link && <ProofChip p={{ id: f.link, bucket: null, path: null, name: f.link, link: f.link }} />}
                   </li>

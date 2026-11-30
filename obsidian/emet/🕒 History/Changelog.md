@@ -1,12 +1,13 @@
 ---
 tags: [emet, history]
-updated: 2026-11-24
+updated: 2026-11-30
 ---
 
-# Changelog (synced from the repo's CHANGELOG.md, 2026-11-24)
+# Changelog (synced from the repo's CHANGELOG.md, 2026-11-30)
 
 Newest first. Format: `YYYY-MM-DD — Name — what changed`
 
+- 2026-11-30 — Alvaro — Exposing Slackers: tasks finished on your own **My board** now count too, and every task shows **what you wrote in it** (its description) on your card. Migration 0074. Boards: dragging task cards is smoother — they drop where the pointer is, anywhere on a column (header and empty space too), and pick up faster (4 px mouse / 0.2 s hold on phone).
 - 2026-11-24 — Alvaro — Exposing Slackers: the proof now **fills itself** from what each person did in emet that week: tasks finished (+ hand-in files), documents and project files uploaded, visits, community and learning points (+ their files/links), meeting notes, ideas, Scout leads worked, sales, posts, project updates, new prospects, fines and strikes. Photos show on the person's card. Files open only for people allowed to open them; project things only for projects the viewer can see. Migration 0072.
 - 2026-11-23 — Alvaro — Exposing Slackers: **tap anyone on the board** to open their week as a big card for the class (scores, what they wrote, proof photos shown, links/files, tasks finished, hours); ← → go through people, works in Show on screen.
 - 2026-11-23 — Alvaro — Exposing Slackers: add **proof files or links** to your week (photos, docs, posts; 10 MB; the class can open them on the board). AI bot left out of the rating. Migration 0071.

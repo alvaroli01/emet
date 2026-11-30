@@ -4,8 +4,8 @@ import { useEffect, useId, useMemo, useRef, useState } from "react";
 import { useRouter, useSearchParams } from "next/navigation";
 import { useLocale, useTranslations } from "next-intl";
 import {
-  DndContext, DragOverlay, KeyboardSensor, MouseSensor, TouchSensor, closestCorners,
-  useDroppable, useSensor, useSensors, type DragEndEvent, type DragOverEvent, type DragStartEvent, type KeyboardCoordinateGetter,
+  DndContext, DragOverlay, KeyboardSensor, MeasuringStrategy, MouseSensor, TouchSensor, closestCorners, pointerWithin,
+  useDroppable, useSensor, useSensors, type DragEndEvent, type DragOverEvent, type CollisionDetection, type DragStartEvent, type KeyboardCoordinateGetter,
 } from "@dnd-kit/core";
 import { SortableContext, arrayMove, sortableKeyboardCoordinates, useSortable, verticalListSortingStrategy } from "@dnd-kit/sortable";
 import { CSS } from "@dnd-kit/utilities";
@@ -85,8 +85,8 @@ export function Board({ data, viewer }: { data: BoardData; viewer: Viewer }) {
 
   const sensors = useSensors(
     // Mouse: drag after moving 6px. Touch: press and hold, so swiping still scrolls the board.
-    useSensor(MouseSensor, { activationConstraint: { distance: 6 } }),
-    useSensor(TouchSensor, { activationConstraint: { delay: 260, tolerance: 8 } }),
+    useSensor(MouseSensor, { activationConstraint: { distance: 4 } }),
+    useSensor(TouchSensor, { activationConstraint: { delay: 200, tolerance: 8 } }),
     useSensor(KeyboardSensor, { coordinateGetter: keyboardCoordinates, keyboardCodes: { start: ["Space"], cancel: ["Escape"], end: ["Space"] } }),
   );
 
@@ -229,7 +229,7 @@ export function Board({ data, viewer }: { data: BoardData; viewer: Viewer }) {
       ) : (
         <div className="mb-2 flex justify-end"><TemplateMenu onUse={applyTemplate} /></div>
       )}
-      <DndContext id={dndId} sensors={sensors} collisionDetection={closestCorners}
+      <DndContext id={dndId} sensors={sensors} collisionDetection={dropTarget} measuring={{ droppable: { strategy: MeasuringStrategy.Always } }}
                   onDragStart={onDragStart} onDragOver={onDragOver} onDragEnd={onDragEnd}
                   onDragCancel={() => { dragging.current = false; setActiveId(null); router.refresh(); }}>
         <div className="-mx-4 flex snap-x snap-mandatory gap-3 overflow-x-auto px-4 pb-4 max-sm:-mx-3 max-sm:px-3 lg:mx-0 lg:snap-none lg:px-0">
@@ -255,6 +255,12 @@ export function Board({ data, viewer }: { data: BoardData; viewer: Viewer }) {
   );
 }
 
+// Drop where the pointer is (card or column); only fall back to the nearest card when the pointer is between columns
+const dropTarget: CollisionDetection = (args) => {
+  const hits = pointerWithin(args);
+  return hits.length ? hits : closestCorners(args);
+};
+
 function buildOrder(lists: ListRow[], cards: BoardCard[]) {
   const o: Record<string, string[]> = Object.fromEntries(lists.map((l) => [l.id, [] as string[]]));
   [...cards].sort((a, b) => a.position - b.position).forEach((c) => o[c.list_id]?.push(c.id));
@@ -278,7 +284,7 @@ function Column({ list, ids, cards, members, rights, onOpen, onAdd, onRename, on
   const done = isDoneList(list);
 
   return (
-    <section data-board-list className="flex w-[82vw] max-w-[300px] shrink-0 snap-start flex-col rounded-[14px] bg-surface-2/60 sm:w-72 xl:w-auto xl:max-w-none xl:min-w-[230px] xl:flex-1">
+    <section ref={setNodeRef} data-board-list className="flex w-[82vw] max-w-[300px] shrink-0 snap-start flex-col rounded-[14px] bg-surface-2/60 sm:w-72 xl:w-auto xl:max-w-none xl:min-w-[230px] xl:flex-1">
       <header className="flex items-center gap-2 px-3 pt-3 pb-2">
         {editing ? (
           <form className="flex-1" onSubmit={(e) => { e.preventDefault(); if (name.trim()) onRename(list.id, name.trim()); setEditing(false); }}>
@@ -309,7 +315,7 @@ function Column({ list, ids, cards, members, rights, onOpen, onAdd, onRename, on
       </header>
 
       <SortableContext id={list.id} items={ids} strategy={verticalListSortingStrategy}>
-        <div ref={setNodeRef} className={`flex min-h-16 flex-1 flex-col gap-2 px-2 pb-2 transition ${isOver ? "rounded-xl bg-surface-2" : ""}`}>
+        <div className={`flex min-h-16 flex-1 flex-col gap-2 px-2 pb-2 transition ${isOver ? "rounded-xl bg-surface-2" : ""}`}>
           {ids.map((id) => cards[id] && (
             <SortableCard key={id} card={cards[id]} members={members} done={done}
                           disabled={!rights.canEditCard(cards[id])} onOpen={() => onOpen(id)} />
