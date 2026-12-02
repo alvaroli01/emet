@@ -8,7 +8,7 @@ updated: 2026-12-02
 > **"Marketing that works in any language."** emet's marketing agency: content, videos, ads and landing pages that bring small businesses customers, made by a team that speaks 7 languages and moves to a new country every year (Year 2 Berlin, Year 3 Korea).
 > Runs under the emet brand, as a nonprofit: all income goes back to emet and the goal (€30K revenue / €15K surplus by June 2027). Clients, accounts and the brand belong to emet, not to one person.
 
-**Status (2 Dec 2026):** playbook written. No clients yet. Niche not picked: everything here works for any type of business.
+**Status (2 Dec 2026):** playbook written, and the system is live in emet HQ → Tools → **Agency** (https://emet-hq.vercel.app/agency): add clients there, plan each month's pieces, and send each client their approval link (button "Copy client's approval link"; they approve without logging in, no answer in 48 h = approved). No clients yet. Niche not picked: everything here works for any type of business.
 
 ## The playbook: how we work, step by step
 | # | Note | Use it when |

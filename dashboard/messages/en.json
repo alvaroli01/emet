@@ -32,7 +32,8 @@
     "projects": "Projects",
     "allProjects": "All projects",
     "tasks": "Tasks",
-    "slackers": "Exposing Slackers"
+    "slackers": "Exposing Slackers",
+    "agency": "Agency"
   },
   "shell": {
     "noGroupYet": "No group yet",
@@ -3645,5 +3646,105 @@
       "update": "Project updates",
       "strike": "Fines & strikes"
     }
+  },
+  "agency": {
+    "title": "emet Agency",
+    "subtitle": "The clients we run marketing for and each one's monthly content calendar. How we work: vault → 🟢 Projects → emet Agency.",
+    "statClients": "Active clients",
+    "statMrr": "Monthly income",
+    "statMrrHint": "Sum of active clients' monthly fee",
+    "statWaiting": "Waiting on clients",
+    "statLate": "Late pieces",
+    "lineLate": "{n, plural, one {# piece is late} other {# pieces are late}}: planned for before today and not scheduled yet",
+    "lineChanges": "A client asked for changes: see the client's note on the piece",
+    "weekTitle": "Due this week, all clients",
+    "weekHint": "The Monday check: every piece up to 7 days ahead that isn't scheduled yet. Red = late.",
+    "weekEmpty": "Nothing due this week. 🎉",
+    "clientsTitle": "Clients",
+    "clientsEmpty": "No clients yet. Leads stay in Scout and the Customer pipeline; add them here once they say yes.",
+    "addClient": "Add client",
+    "calendarTitle": "Content calendar · {client}",
+    "calendarEmpty": "Nothing planned this month. Plan next month in week 1.",
+    "addPiece": "Add piece",
+    "prevMonth": "Previous month",
+    "nextMonth": "Next month",
+    "progress": "{live} of {total} scheduled or live",
+    "copyLink": "Copy client's approval link",
+    "linkCopied": "Link copied: send it to the client (no login needed)",
+    "flowHint": "Flow: Idea → Making → Check (native speaker + brand) → Sent to client → Approved → Scheduled → Live. The client approves in their link; no answer in 48 h = approved. Pieces sent back show the client's note and go back to Making.",
+    "f": {
+      "name": "Client",
+      "package": "Package",
+      "fee": "€ / month",
+      "status": "Status",
+      "mainContact": "Main contact",
+      "renewal": "Renewal",
+      "start": "Start date",
+      "languages": "Languages",
+      "platforms": "Platforms",
+      "drive": "Drive folder",
+      "notes": "Notes",
+      "date": "Date",
+      "platform": "Platform",
+      "format": "Format",
+      "idea": "Idea / copy",
+      "goal": "Goal",
+      "language": "Language",
+      "owner": "Who makes it",
+      "file": "File link",
+      "clientNote": "Client's note"
+    },
+    "package": {
+      "starter": "Starter",
+      "growth": "Growth",
+      "expansion": "Expansion",
+      "custom": "Custom"
+    },
+    "clientStatus": {
+      "onboarding": "Onboarding",
+      "active": "Active",
+      "paused": "Paused",
+      "ended": "Ended"
+    },
+    "format": {
+      "post": "Post",
+      "carousel": "Carousel",
+      "reel": "Reel / video",
+      "story": "Story",
+      "ad": "Ad",
+      "other": "Other"
+    },
+    "goal": {
+      "reach": "Reach",
+      "trust": "Trust",
+      "sell": "Sell"
+    },
+    "pieceStatus": {
+      "idea": "Idea",
+      "making": "Making",
+      "check": "Check",
+      "to_client": "Sent to client",
+      "approved": "Approved",
+      "scheduled": "Scheduled",
+      "live": "Live"
+    }
+  },
+  "agencyReview": {
+    "title": "Content for {client}",
+    "subtitle": "Here's what we prepared for you. Approve each piece, or tell us what to change.",
+    "toReview": "To review ({n})",
+    "open": "Open the file",
+    "approve": "Approve",
+    "change": "Ask for changes",
+    "changePlaceholder": "What should we change?",
+    "sendChanges": "Send",
+    "cancel": "Cancel",
+    "approved": "Approved, thank you!",
+    "sentBack": "Got it, we'll change it",
+    "error": "Couldn't save. Try again.",
+    "nothing": "Nothing to review right now.",
+    "auto": "If you don't answer within 48 hours, we take it as approved.",
+    "doneTitle": "Approved and published",
+    "notFound": "This link doesn't work anymore. Ask your emet contact for a new one."
   }
 }

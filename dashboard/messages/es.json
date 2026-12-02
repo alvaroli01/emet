@@ -32,7 +32,8 @@
     "projects": "Proyectos",
     "allProjects": "Todos los proyectos",
     "tasks": "Tareas",
-    "slackers": "Exposing Slackers"
+    "slackers": "Exposing Slackers",
+    "agency": "Agencia"
   },
   "shell": {
     "noGroupYet": "Sin grupo todavía",
@@ -3645,5 +3646,105 @@
       "update": "Novedades de proyectos",
       "strike": "Multas y strikes"
     }
+  },
+  "agency": {
+    "title": "emet Agency",
+    "subtitle": "Los clientes a los que llevamos el marketing y el calendario de contenido de cada uno. Cómo trabajamos: vault → 🟢 Projects → emet Agency.",
+    "statClients": "Clientes activos",
+    "statMrr": "Ingresos mensuales",
+    "statMrrHint": "Suma de la cuota mensual de los clientes activos",
+    "statWaiting": "Esperando al cliente",
+    "statLate": "Piezas atrasadas",
+    "lineLate": "{n, plural, one {# pieza va atrasada} other {# piezas van atrasadas}}: planificadas para antes de hoy y sin programar",
+    "lineChanges": "Un cliente pidió cambios: mira la nota del cliente en la pieza",
+    "weekTitle": "Para esta semana, todos los clientes",
+    "weekHint": "El repaso del lunes: todas las piezas hasta 7 días vista que aún no están programadas. En rojo = atrasadas.",
+    "weekEmpty": "Nada pendiente esta semana. 🎉",
+    "clientsTitle": "Clientes",
+    "clientsEmpty": "Aún no hay clientes. Los leads siguen en Scout y en el pipeline de Customer; añádelos aquí cuando digan que sí.",
+    "addClient": "Añadir cliente",
+    "calendarTitle": "Calendario de contenido · {client}",
+    "calendarEmpty": "Nada planificado este mes. Planifica el mes siguiente en la semana 1.",
+    "addPiece": "Añadir pieza",
+    "prevMonth": "Mes anterior",
+    "nextMonth": "Mes siguiente",
+    "progress": "{live} de {total} programadas o publicadas",
+    "copyLink": "Copiar enlace de aprobación del cliente",
+    "linkCopied": "Enlace copiado: envíaselo al cliente (no necesita cuenta)",
+    "flowHint": "Flujo: Idea → Haciendo → Revisión (nativo + marca) → Enviada al cliente → Aprobada → Programada → Publicada. El cliente aprueba en su enlace; sin respuesta en 48 h = aprobada. Las piezas devueltas muestran la nota del cliente y vuelven a Haciendo.",
+    "f": {
+      "name": "Cliente",
+      "package": "Paquete",
+      "fee": "€ / mes",
+      "status": "Estado",
+      "mainContact": "Contacto principal",
+      "renewal": "Renovación",
+      "start": "Fecha de inicio",
+      "languages": "Idiomas",
+      "platforms": "Plataformas",
+      "drive": "Carpeta de Drive",
+      "notes": "Notas",
+      "date": "Fecha",
+      "platform": "Plataforma",
+      "format": "Formato",
+      "idea": "Idea / texto",
+      "goal": "Objetivo",
+      "language": "Idioma",
+      "owner": "Quién la hace",
+      "file": "Enlace al archivo",
+      "clientNote": "Nota del cliente"
+    },
+    "package": {
+      "starter": "Starter",
+      "growth": "Growth",
+      "expansion": "Expansion",
+      "custom": "A medida"
+    },
+    "clientStatus": {
+      "onboarding": "Onboarding",
+      "active": "Activo",
+      "paused": "En pausa",
+      "ended": "Terminado"
+    },
+    "format": {
+      "post": "Post",
+      "carousel": "Carrusel",
+      "reel": "Reel / vídeo",
+      "story": "Story",
+      "ad": "Anuncio",
+      "other": "Otro"
+    },
+    "goal": {
+      "reach": "Alcance",
+      "trust": "Confianza",
+      "sell": "Venta"
+    },
+    "pieceStatus": {
+      "idea": "Idea",
+      "making": "Haciendo",
+      "check": "Revisión",
+      "to_client": "Enviada al cliente",
+      "approved": "Aprobada",
+      "scheduled": "Programada",
+      "live": "Publicada"
+    }
+  },
+  "agencyReview": {
+    "title": "Contenido para {client}",
+    "subtitle": "Esto es lo que hemos preparado para ti. Aprueba cada pieza o dinos qué cambiar.",
+    "toReview": "Por revisar ({n})",
+    "open": "Abrir el archivo",
+    "approve": "Aprobar",
+    "change": "Pedir cambios",
+    "changePlaceholder": "¿Qué deberíamos cambiar?",
+    "sendChanges": "Enviar",
+    "cancel": "Cancelar",
+    "approved": "¡Aprobado, gracias!",
+    "sentBack": "Entendido, lo cambiamos",
+    "error": "No se pudo guardar. Inténtalo de nuevo.",
+    "nothing": "No hay nada que revisar ahora.",
+    "auto": "Si no respondes en 48 horas, lo damos por aprobado.",
+    "doneTitle": "Aprobado y publicado",
+    "notFound": "Este enlace ya no funciona. Pide uno nuevo a tu contacto de emet."
   }
 }

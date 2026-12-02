@@ -32,7 +32,8 @@
     "projects": "Projektit",
     "allProjects": "Kaikki projektit",
     "tasks": "Tehtävät",
-    "slackers": "Exposing Slackers"
+    "slackers": "Exposing Slackers",
+    "agency": "Toimisto"
   },
   "shell": {
     "noGroupYet": "Ei vielä ryhmää",
@@ -3645,5 +3646,105 @@
       "update": "Projektipäivitykset",
       "strike": "Sakot ja strikes"
     }
+  },
+  "agency": {
+    "title": "emet Agency",
+    "subtitle": "Asiakkaat, joiden markkinoinnin hoidamme, ja jokaisen kuukausittainen sisältökalenteri. Näin toimimme: vault → 🟢 Projects → emet Agency.",
+    "statClients": "Aktiiviset asiakkaat",
+    "statMrr": "Kuukausitulot",
+    "statMrrHint": "Aktiivisten asiakkaiden kuukausimaksujen summa",
+    "statWaiting": "Odottaa asiakasta",
+    "statLate": "Myöhässä olevat",
+    "lineLate": "{n, plural, one {# sisältö on myöhässä} other {# sisältöä on myöhässä}}: suunniteltu ennen tätä päivää eikä vielä ajastettu",
+    "lineChanges": "Asiakas pyysi muutoksia: katso asiakkaan huomautus sisällössä",
+    "weekTitle": "Tällä viikolla, kaikki asiakkaat",
+    "weekHint": "Maanantain tarkistus: kaikki seuraavan 7 päivän sisällöt, joita ei ole vielä ajastettu. Punainen = myöhässä.",
+    "weekEmpty": "Tällä viikolla ei ole mitään. 🎉",
+    "clientsTitle": "Asiakkaat",
+    "clientsEmpty": "Ei vielä asiakkaita. Liidit pysyvät Scoutissa ja Customer-putkessa; lisää ne tänne, kun he sanovat kyllä.",
+    "addClient": "Lisää asiakas",
+    "calendarTitle": "Sisältökalenteri · {client}",
+    "calendarEmpty": "Tälle kuulle ei ole suunniteltu mitään. Suunnittele seuraava kuukausi viikolla 1.",
+    "addPiece": "Lisää sisältö",
+    "prevMonth": "Edellinen kuukausi",
+    "nextMonth": "Seuraava kuukausi",
+    "progress": "{live} / {total} ajastettu tai julkaistu",
+    "copyLink": "Kopioi asiakkaan hyväksyntälinkki",
+    "linkCopied": "Linkki kopioitu: lähetä se asiakkaalle (ei kirjautumista)",
+    "flowHint": "Kulku: Idea → Työn alla → Tarkistus (natiivi + brändi) → Lähetetty asiakkaalle → Hyväksytty → Ajastettu → Julkaistu. Asiakas hyväksyy omasta linkistään; ei vastausta 48 h:ssa = hyväksytty. Palautetuissa näkyy asiakkaan huomautus ja ne palaavat Työn alle.",
+    "f": {
+      "name": "Asiakas",
+      "package": "Paketti",
+      "fee": "€ / kk",
+      "status": "Tila",
+      "mainContact": "Pääyhteyshenkilö",
+      "renewal": "Uusiminen",
+      "start": "Aloituspäivä",
+      "languages": "Kielet",
+      "platforms": "Alustat",
+      "drive": "Drive-kansio",
+      "notes": "Muistiinpanot",
+      "date": "Päivä",
+      "platform": "Alusta",
+      "format": "Muoto",
+      "idea": "Idea / teksti",
+      "goal": "Tavoite",
+      "language": "Kieli",
+      "owner": "Kuka tekee",
+      "file": "Tiedoston linkki",
+      "clientNote": "Asiakkaan huomautus"
+    },
+    "package": {
+      "starter": "Starter",
+      "growth": "Growth",
+      "expansion": "Expansion",
+      "custom": "Räätälöity"
+    },
+    "clientStatus": {
+      "onboarding": "Perehdytys",
+      "active": "Aktiivinen",
+      "paused": "Tauolla",
+      "ended": "Päättynyt"
+    },
+    "format": {
+      "post": "Julkaisu",
+      "carousel": "Karuselli",
+      "reel": "Reel / video",
+      "story": "Tarina",
+      "ad": "Mainos",
+      "other": "Muu"
+    },
+    "goal": {
+      "reach": "Näkyvyys",
+      "trust": "Luottamus",
+      "sell": "Myynti"
+    },
+    "pieceStatus": {
+      "idea": "Idea",
+      "making": "Työn alla",
+      "check": "Tarkistus",
+      "to_client": "Lähetetty asiakkaalle",
+      "approved": "Hyväksytty",
+      "scheduled": "Ajastettu",
+      "live": "Julkaistu"
+    }
+  },
+  "agencyReview": {
+    "title": "Sisällöt: {client}",
+    "subtitle": "Tässä on, mitä valmistelimme sinulle. Hyväksy jokainen sisältö tai kerro, mitä muutetaan.",
+    "toReview": "Tarkistettavana ({n})",
+    "open": "Avaa tiedosto",
+    "approve": "Hyväksy",
+    "change": "Pyydä muutoksia",
+    "changePlaceholder": "Mitä meidän pitäisi muuttaa?",
+    "sendChanges": "Lähetä",
+    "cancel": "Peruuta",
+    "approved": "Hyväksytty, kiitos!",
+    "sentBack": "Selvä, muutamme sen",
+    "error": "Tallennus epäonnistui. Yritä uudelleen.",
+    "nothing": "Ei tarkistettavaa juuri nyt.",
+    "auto": "Jos et vastaa 48 tunnin kuluessa, katsomme sen hyväksytyksi.",
+    "doneTitle": "Hyväksytty ja julkaistu",
+    "notFound": "Tämä linkki ei enää toimi. Pyydä uusi emet-yhteyshenkilöltäsi."
   }
 }

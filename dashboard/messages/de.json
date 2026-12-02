@@ -32,7 +32,8 @@
     "projects": "Projekte",
     "allProjects": "Alle Projekte",
     "tasks": "Aufgaben",
-    "slackers": "Exposing Slackers"
+    "slackers": "Exposing Slackers",
+    "agency": "Agentur"
   },
   "shell": {
     "noGroupYet": "Noch keine Gruppe",
@@ -3645,5 +3646,105 @@
       "update": "Projekt-Updates",
       "strike": "Strafen & Strikes"
     }
+  },
+  "agency": {
+    "title": "emet Agency",
+    "subtitle": "Die Kunden, für die wir das Marketing machen, und der monatliche Content-Kalender jedes Kunden. So arbeiten wir: Vault → 🟢 Projects → emet Agency.",
+    "statClients": "Aktive Kunden",
+    "statMrr": "Monatliche Einnahmen",
+    "statMrrHint": "Summe der Monatsgebühren aktiver Kunden",
+    "statWaiting": "Warten auf Kunden",
+    "statLate": "Verspätete Beiträge",
+    "lineLate": "{n, plural, one {# Beitrag ist verspätet} other {# Beiträge sind verspätet}}: vor heute geplant und noch nicht eingeplant",
+    "lineChanges": "Ein Kunde hat Änderungen gewünscht: siehe die Notiz des Kunden am Beitrag",
+    "weekTitle": "Diese Woche fällig, alle Kunden",
+    "weekHint": "Der Montags-Check: alle Beiträge bis 7 Tage im Voraus, die noch nicht eingeplant sind. Rot = verspätet.",
+    "weekEmpty": "Diese Woche ist nichts fällig. 🎉",
+    "clientsTitle": "Kunden",
+    "clientsEmpty": "Noch keine Kunden. Leads bleiben in Scout und in der Customer-Pipeline; trag sie hier ein, sobald sie Ja sagen.",
+    "addClient": "Kunde hinzufügen",
+    "calendarTitle": "Content-Kalender · {client}",
+    "calendarEmpty": "Diesen Monat ist nichts geplant. Plane den nächsten Monat in Woche 1.",
+    "addPiece": "Beitrag hinzufügen",
+    "prevMonth": "Vorheriger Monat",
+    "nextMonth": "Nächster Monat",
+    "progress": "{live} von {total} eingeplant oder live",
+    "copyLink": "Freigabe-Link des Kunden kopieren",
+    "linkCopied": "Link kopiert: schick ihn dem Kunden (kein Login nötig)",
+    "flowHint": "Ablauf: Idee → In Arbeit → Prüfung (Muttersprachler + Marke) → An Kunden gesendet → Freigegeben → Eingeplant → Live. Der Kunde gibt über seinen Link frei; keine Antwort in 48 h = freigegeben. Zurückgeschickte Beiträge zeigen die Notiz des Kunden und gehen zurück auf In Arbeit.",
+    "f": {
+      "name": "Kunde",
+      "package": "Paket",
+      "fee": "€ / Monat",
+      "status": "Status",
+      "mainContact": "Hauptkontakt",
+      "renewal": "Verlängerung",
+      "start": "Startdatum",
+      "languages": "Sprachen",
+      "platforms": "Plattformen",
+      "drive": "Drive-Ordner",
+      "notes": "Notizen",
+      "date": "Datum",
+      "platform": "Plattform",
+      "format": "Format",
+      "idea": "Idee / Text",
+      "goal": "Ziel",
+      "language": "Sprache",
+      "owner": "Wer macht es",
+      "file": "Datei-Link",
+      "clientNote": "Notiz des Kunden"
+    },
+    "package": {
+      "starter": "Starter",
+      "growth": "Growth",
+      "expansion": "Expansion",
+      "custom": "Individuell"
+    },
+    "clientStatus": {
+      "onboarding": "Onboarding",
+      "active": "Aktiv",
+      "paused": "Pausiert",
+      "ended": "Beendet"
+    },
+    "format": {
+      "post": "Post",
+      "carousel": "Karussell",
+      "reel": "Reel / Video",
+      "story": "Story",
+      "ad": "Anzeige",
+      "other": "Andere"
+    },
+    "goal": {
+      "reach": "Reichweite",
+      "trust": "Vertrauen",
+      "sell": "Verkauf"
+    },
+    "pieceStatus": {
+      "idea": "Idee",
+      "making": "In Arbeit",
+      "check": "Prüfung",
+      "to_client": "An Kunden gesendet",
+      "approved": "Freigegeben",
+      "scheduled": "Eingeplant",
+      "live": "Live"
+    }
+  },
+  "agencyReview": {
+    "title": "Inhalte für {client}",
+    "subtitle": "Das haben wir für dich vorbereitet. Gib jeden Beitrag frei oder sag uns, was wir ändern sollen.",
+    "toReview": "Zu prüfen ({n})",
+    "open": "Datei öffnen",
+    "approve": "Freigeben",
+    "change": "Änderungen anfragen",
+    "changePlaceholder": "Was sollen wir ändern?",
+    "sendChanges": "Senden",
+    "cancel": "Abbrechen",
+    "approved": "Freigegeben, danke!",
+    "sentBack": "Verstanden, wir ändern es",
+    "error": "Speichern fehlgeschlagen. Versuch es nochmal.",
+    "nothing": "Gerade gibt es nichts zu prüfen.",
+    "auto": "Wenn du nicht innerhalb von 48 Stunden antwortest, gilt es als freigegeben.",
+    "doneTitle": "Freigegeben und veröffentlicht",
+    "notFound": "Dieser Link funktioniert nicht mehr. Bitte deinen emet-Kontakt um einen neuen."
   }
 }

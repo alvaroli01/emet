@@ -4,7 +4,7 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useTranslations } from "next-intl";
 import { useEffect, useState } from "react";
-import { LayoutDashboard, Users, Menu, X, Tent, AudioLines, Lightbulb, Sun, Radar, ChevronDown, ChevronsLeft, ChevronsRight, Sparkles, FolderKanban, ListChecks, Siren } from "lucide-react";
+import { LayoutDashboard, Users, Menu, X, Tent, AudioLines, Lightbulb, Sun, Radar, ChevronDown, ChevronsLeft, ChevronsRight, Sparkles, FolderKanban, ListChecks, Siren, Megaphone } from "lucide-react";
 import type { Group } from "@/lib/session";
 import { LogoMark } from "@/components/summit/logo";
 import { GroupIcon } from "@/components/group-icon";
@@ -30,6 +30,7 @@ function useSections({ groups, myGroupId, showProjects }: Props) {
     { key: "tools", label: t("sectionTools"), items: [
       { href: "/lab", label: t("lab"), icon: <Lightbulb size={17} /> },
       { href: "/scout", label: t("scout"), icon: <Radar size={17} /> },
+      { href: "/agency", label: t("agency"), icon: <Megaphone size={17} /> },
       { href: "/meetings", label: t("meetings"), icon: <AudioLines size={17} /> },
       { href: "/team", label: t("team"), icon: <Users size={17} /> },
       { href: "/slackers", label: t("slackers"), icon: <Siren size={17} /> },

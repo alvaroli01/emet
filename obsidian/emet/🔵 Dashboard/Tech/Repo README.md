@@ -19,7 +19,7 @@ emet is a 15-person non-profit team that is part of **LEINN Internacional** (uni
 - **Started:** 13 Oct 2026 — everything is being built from scratch.
 - **Repo owner:** Alvaro
 - **What we sell:** _not decided yet_ — the team brainstorms this during the week of 19 Oct 2026.
-  - In progress: **emet Agency**, a marketing agency for small businesses ("Marketing that works in any language"): monthly content/video/ads packages, run by the whole team. Playbook (2 Dec 2026): vault `🟢 Projects/emet Agency/`. Niche, sellers, final prices and nonprofit invoicing still to decide (§10).
+  - In progress: **emet Agency**, a marketing agency for small businesses ("Marketing that works in any language"): monthly content/video/ads packages, run by the whole team. Playbook (2 Dec 2026): vault `🟢 Projects/emet Agency/`. Runs in emet HQ → Tools → **Agency** (`/agency`): client list, monthly income, each client's content calendar, the "due this week" check, and a private approval link per client (`/a/<token>`, no login; no answer in 48 h = approved). Migration 0076. Niche, sellers, final prices and nonprofit invoicing still to decide (§10).
   - In progress: **Wep**, photoreal 3D renders and virtual tours of properties for estate agencies (first client job Nov 2026). Code: github.com/alvaroli01/3d-modeling-emet. Vault: `🟢 Projects/Wep/`. Business website **wepemet**: https://wep-emet.pages.dev (private code: github.com/alvaroli01/wep-emet-web, vault `🟢 Projects/Wep/wepemet website.md`).
 
 ## 2. The goal

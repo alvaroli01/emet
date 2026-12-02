@@ -32,7 +32,8 @@
     "projects": "Projets",
     "allProjects": "Tous les projets",
     "tasks": "Tâches",
-    "slackers": "Exposing Slackers"
+    "slackers": "Exposing Slackers",
+    "agency": "Agence"
   },
   "shell": {
     "noGroupYet": "Pas encore de groupe",
@@ -3645,5 +3646,105 @@
       "update": "Nouvelles des projets",
       "strike": "Amendes et strikes"
     }
+  },
+  "agency": {
+    "title": "emet Agency",
+    "subtitle": "Les clients dont nous gérons le marketing et le calendrier de contenu mensuel de chacun. Notre méthode : vault → 🟢 Projects → emet Agency.",
+    "statClients": "Clients actifs",
+    "statMrr": "Revenu mensuel",
+    "statMrrHint": "Somme des forfaits mensuels des clients actifs",
+    "statWaiting": "En attente des clients",
+    "statLate": "Contenus en retard",
+    "lineLate": "{n, plural, one {# contenu est en retard} other {# contenus sont en retard}} : prévus avant aujourd'hui et pas encore programmés",
+    "lineChanges": "Un client a demandé des modifications : voir sa note sur le contenu",
+    "weekTitle": "À rendre cette semaine, tous les clients",
+    "weekHint": "Le point du lundi : tous les contenus jusqu'à 7 jours qui ne sont pas encore programmés. En rouge = en retard.",
+    "weekEmpty": "Rien à rendre cette semaine. 🎉",
+    "clientsTitle": "Clients",
+    "clientsEmpty": "Pas encore de clients. Les leads restent dans Scout et le pipeline Customer ; ajoutez-les ici quand ils disent oui.",
+    "addClient": "Ajouter un client",
+    "calendarTitle": "Calendrier de contenu · {client}",
+    "calendarEmpty": "Rien de prévu ce mois-ci. Préparez le mois suivant en semaine 1.",
+    "addPiece": "Ajouter un contenu",
+    "prevMonth": "Mois précédent",
+    "nextMonth": "Mois suivant",
+    "progress": "{live} sur {total} programmés ou en ligne",
+    "copyLink": "Copier le lien de validation du client",
+    "linkCopied": "Lien copié : envoyez-le au client (pas besoin de compte)",
+    "flowHint": "Étapes : Idée → En cours → Vérification (natif + marque) → Envoyé au client → Validé → Programmé → En ligne. Le client valide via son lien ; pas de réponse en 48 h = validé. Les contenus renvoyés affichent la note du client et repassent En cours.",
+    "f": {
+      "name": "Client",
+      "package": "Forfait",
+      "fee": "€ / mois",
+      "status": "Statut",
+      "mainContact": "Contact principal",
+      "renewal": "Renouvellement",
+      "start": "Date de début",
+      "languages": "Langues",
+      "platforms": "Plateformes",
+      "drive": "Dossier Drive",
+      "notes": "Notes",
+      "date": "Date",
+      "platform": "Plateforme",
+      "format": "Format",
+      "idea": "Idée / texte",
+      "goal": "Objectif",
+      "language": "Langue",
+      "owner": "Qui le fait",
+      "file": "Lien du fichier",
+      "clientNote": "Note du client"
+    },
+    "package": {
+      "starter": "Starter",
+      "growth": "Growth",
+      "expansion": "Expansion",
+      "custom": "Sur mesure"
+    },
+    "clientStatus": {
+      "onboarding": "Onboarding",
+      "active": "Actif",
+      "paused": "En pause",
+      "ended": "Terminé"
+    },
+    "format": {
+      "post": "Post",
+      "carousel": "Carrousel",
+      "reel": "Reel / vidéo",
+      "story": "Story",
+      "ad": "Publicité",
+      "other": "Autre"
+    },
+    "goal": {
+      "reach": "Portée",
+      "trust": "Confiance",
+      "sell": "Vente"
+    },
+    "pieceStatus": {
+      "idea": "Idée",
+      "making": "En cours",
+      "check": "Vérification",
+      "to_client": "Envoyé au client",
+      "approved": "Validé",
+      "scheduled": "Programmé",
+      "live": "En ligne"
+    }
+  },
+  "agencyReview": {
+    "title": "Contenus pour {client}",
+    "subtitle": "Voici ce que nous avons préparé pour vous. Validez chaque contenu ou dites-nous quoi changer.",
+    "toReview": "À valider ({n})",
+    "open": "Ouvrir le fichier",
+    "approve": "Valider",
+    "change": "Demander des modifications",
+    "changePlaceholder": "Que devons-nous changer ?",
+    "sendChanges": "Envoyer",
+    "cancel": "Annuler",
+    "approved": "Validé, merci !",
+    "sentBack": "Compris, on le modifie",
+    "error": "Échec de l'enregistrement. Réessayez.",
+    "nothing": "Rien à valider pour le moment.",
+    "auto": "Sans réponse sous 48 heures, nous considérons le contenu comme validé.",
+    "doneTitle": "Validés et publiés",
+    "notFound": "Ce lien ne fonctionne plus. Demandez-en un nouveau à votre contact emet."
   }
 }
