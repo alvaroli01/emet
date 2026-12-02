@@ -12,6 +12,7 @@ emet is a 15-person non-profit team that is part of **LEINN Internacional** (uni
 - **Started:** 13 Oct 2026 — everything is being built from scratch.
 - **Repo owner:** Alvaro
 - **What we sell:** _not decided yet_ — the team brainstorms this during the week of 19 Oct 2026.
+  - In progress: **emet Agency**, a marketing agency for small businesses ("Marketing that works in any language"): monthly content/video/ads packages, run by the whole team. Playbook (2 Dec 2026): vault `🟢 Projects/emet Agency/`. Niche, sellers, final prices and nonprofit invoicing still to decide (§10).
   - In progress: **Wep**, photoreal 3D renders and virtual tours of properties for estate agencies (first client job Nov 2026). Code: github.com/alvaroli01/3d-modeling-emet. Vault: `🟢 Projects/Wep/`. Business website **wepemet**: https://wep-emet.pages.dev (private code: github.com/alvaroli01/wep-emet-web, vault `🟢 Projects/Wep/wepemet website.md`).
 
 ## 2. The goal
@@ -217,6 +218,8 @@ Each member's self-review and peer-review results are summarised in [`docs/team-
 | 2026-11-23 | New weekly dynamic **Exposing Slackers**: self score vs. class score vs. what the dashboard shows each person did, kept week by week as proof. Votes secret, only averages shown; people away that week are marked Away | Alvaro |
 
 ## 10. Open questions
+
+- **emet Agency (2 Dec 2026):** which niche first? Who are the 2 sellers? Final prices inside the package ranges? How does emet invoice clients as a nonprofit? What do we spend the money on first?
 
 - **Chinese event (25 Nov):** venue, project leader, their 6 products from the PPT (flower pastry, bookmark, bamboo weaving, marbled fan, embroidered wallet, herbal sachet — €2–8) need quantities, cost price and our share; flower pastry may contain lard (can't enter the EU in luggage); revenue split with the Chinese students (meeting 23 Oct) and between emet and Olin, raffle permission from the Basque Government (€5 × 1,000 tickets), sponsors, €10 entrance. See the vault note `Chinese event (25 Nov)`. (Alvaro)
 

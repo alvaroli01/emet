@@ -12,6 +12,9 @@ updated: 2026-11-10
 - [[Projects in emet HQ]]: all 9 projects, who's on each, goals (pulled from the app)
 - [[Projects & ideas]]: where the ideas came from
 
+## 📣 emet Agency (whole team)
+- [[emet Agency]]: our marketing agency, "Marketing that works in any language". Playbook: packages, client journey, call script, proposal, onboarding, monthly cycle, report, outreach in 7 languages, pilot clients.
+
 ## 🏠 Wep: 3D renders, tours & websites (Alvaro)
 - [[Wep (3D renders & virtual tours)]]: what we sell and how a job runs
 - [[Wep - Piso reforma (cliente 1)]]: first client, 26 photos delivered (round 2 on 9 Nov)
