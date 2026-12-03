@@ -4,6 +4,7 @@ import { weekStart } from "@/lib/metrics";
 
 /** Everything the Finance dashboard draws, in one load (only rows the viewer may read). */
 export type FinanceDash = {
+  available: number;
   total: number; changePct: number | null; monthIn: number; monthOut: number;
   methods: { key: string; amount: number; spark: number[]; changePct: number | null }[];
   daily: { day: string; in: number; out: number }[]; in30: number;
@@ -30,6 +31,7 @@ export async function loadFinanceDash(today: string): Promise<FinanceDash> {
   const prevMonth = new Date(Date.parse(month + "-01T00:00:00Z") - DAY).toISOString().slice(0, 7);
   const inMonth = (rows: { date: string; amount: unknown }[], m: string) => rows.filter((r) => r.date.startsWith(m)).reduce((a, r) => a + n(r.amount), 0);
   const total = sales.reduce((a, r) => a + n(r.amount), 0);
+  const available = total - exps.reduce((a, r) => a + n(r.amount), 0);
   const monthIn = inMonth(sales, month), prevIn = inMonth(sales, prevMonth);
   const pct = (a: number, b: number) => (b > 0 ? (a - b) / b : null);
 
@@ -80,7 +82,7 @@ export async function loadFinanceDash(today: string): Promise<FinanceDash> {
 
   return {
     in30: sales.filter((r) => r.date >= days[0]).reduce((a, r) => a + n(r.amount), 0),
-    total, changePct: pct(monthIn, prevIn), monthIn, monthOut: inMonth(exps, month), methods, daily, weekOut, todayIdx,
+    available, total, changePct: pct(monthIn, prevIn), monthIn, monthOut: inMonth(exps, month), methods, daily, weekOut, todayIdx,
     weekOutTotal: weekOut.reduce((a, b) => a + b, 0), recent, flow: { nodes, links }, heat, net30: heat.slice(-30).reduce((a, b) => a + b, 0),
     pendingClaims: c.count ?? 0,
   };

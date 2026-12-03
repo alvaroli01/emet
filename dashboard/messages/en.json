@@ -2566,6 +2566,8 @@
   },
   "financeDash": {
     "totalRevenue": "Total revenue",
+    "moneyNow": "Money we have now",
+    "earnedAllTime": "Earned all time",
     "thisMonthIn": "In this month",
     "thisMonthOut": "Out this month",
     "logSale": "Log a sale",

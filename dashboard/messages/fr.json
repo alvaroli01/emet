@@ -2566,6 +2566,8 @@
   },
   "financeDash": {
     "totalRevenue": "Chiffre d’affaires total",
+    "moneyNow": "Argent disponible",
+    "earnedAllTime": "Gagné depuis le début",
     "thisMonthIn": "Entrées ce mois-ci",
     "thisMonthOut": "Sorties ce mois-ci",
     "logSale": "Enregistrer une vente",

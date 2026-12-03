@@ -2566,6 +2566,8 @@
   },
   "financeDash": {
     "totalRevenue": "Общая выручка",
+    "moneyNow": "Деньги сейчас",
+    "earnedAllTime": "Заработано всего",
     "thisMonthIn": "Приход за месяц",
     "thisMonthOut": "Расход за месяц",
     "logSale": "Записать продажу",

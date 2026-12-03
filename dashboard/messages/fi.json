@@ -2566,6 +2566,8 @@
   },
   "financeDash": {
     "totalRevenue": "Kokonaistulot",
+    "moneyNow": "Rahaa nyt",
+    "earnedAllTime": "Ansaittu yhteensä",
     "thisMonthIn": "Tässä kuussa sisään",
     "thisMonthOut": "Tässä kuussa ulos",
     "logSale": "Kirjaa myynti",

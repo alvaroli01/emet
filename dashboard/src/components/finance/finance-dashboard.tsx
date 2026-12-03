@@ -49,11 +49,19 @@ export function FinanceDashboard({ d, canEdit }: { d: FinanceDash; canEdit: bool
       {/* Header: total + actions */}
       <section className="flex flex-wrap items-end justify-between gap-4 pt-1">
         <div>
-          <p className="text-sm text-muted">{t("totalRevenue")}</p>
-          <p className="mt-1 flex items-center gap-2.5">
-            <span className="readout text-[clamp(2rem,4.5vw,2.75rem)] leading-none">{eur(d.total, locale, 2)}</span>
-            <Change v={d.changePct} />
-          </p>
+          <div className="flex flex-wrap gap-x-8 gap-y-3">
+            <div>
+              <p className="text-sm text-muted">{t("moneyNow")}</p>
+              <p className="readout mt-1 text-[clamp(2rem,4.5vw,2.75rem)] leading-none">{eur(d.available, locale, 2)}</p>
+            </div>
+            <div>
+              <p className="text-sm text-muted">{t("earnedAllTime")}</p>
+              <p className="mt-1 flex items-center gap-2.5">
+                <span className="readout text-[clamp(2rem,4.5vw,2.75rem)] leading-none">{eur(d.total, locale, 2)}</span>
+                <Change v={d.changePct} />
+              </p>
+            </div>
+          </div>
           <p className="mt-2 flex flex-wrap gap-x-4 gap-y-1 text-sm text-muted">
             <span>{t("thisMonthIn")}: <span className="text-ink">{eur(d.monthIn, locale)}</span></span>
             <span>{t("thisMonthOut")}: <span className="text-ink">{eur(d.monthOut, locale)}</span></span>

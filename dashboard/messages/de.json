@@ -2566,6 +2566,8 @@
   },
   "financeDash": {
     "totalRevenue": "Gesamtumsatz",
+    "moneyNow": "Geld, das wir jetzt haben",
+    "earnedAllTime": "Insgesamt eingenommen",
     "thisMonthIn": "Diesen Monat rein",
     "thisMonthOut": "Diesen Monat raus",
     "logSale": "Verkauf eintragen",
