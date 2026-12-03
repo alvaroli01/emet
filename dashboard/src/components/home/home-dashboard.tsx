@@ -196,19 +196,19 @@ export function HomeDashboard({ d }: { d: HomeData }) {
 
       {/* Glass pill controls */}
       <div className="-mx-3 mb-3 flex gap-2 overflow-x-auto px-3 pb-1 [scrollbar-width:none] sm:mx-0 sm:justify-end sm:px-0">
-        <button onClick={() => window.dispatchEvent(new Event("emet:palette"))} aria-label={t("search")} className="glass-pill size-11 shrink-0 justify-center text-white"><Search size={17} /></button>
-        <Link href="/board" aria-label={t("newTask")} className="glass-pill size-11 shrink-0 justify-center text-white"><PenLine size={17} /></Link>
-        <span className="glass-pill h-11 shrink-0 gap-1 px-1.5 text-sm text-white" role="group" aria-label={t("period")}>
-          <span className="flex rounded-full bg-white/10 p-0.5 text-xs">
+        <button onClick={() => window.dispatchEvent(new Event("emet:palette"))} aria-label={t("search")} className="glass-pill size-11 shrink-0 justify-center text-ink"><Search size={17} /></button>
+        <Link href="/board" aria-label={t("newTask")} className="glass-pill size-11 shrink-0 justify-center text-ink"><PenLine size={17} /></Link>
+        <span className="glass-pill h-11 shrink-0 gap-1 px-1.5 text-sm text-ink" role="group" aria-label={t("period")}>
+          <span className="flex rounded-full bg-ink/10 p-0.5 text-xs">
             {(["week", "month"] as const).map((u) => <button key={u} type="button" onClick={() => switchUnit(u)} aria-pressed={unit === u}
-              className={`rounded-full px-2.5 py-1 ${unit === u ? "bg-white font-medium text-black" : "text-white/80"}`}>{t(u === "week" ? "week" : "month")}</button>)}
+              className={`rounded-full px-2.5 py-1 ${unit === u ? "bg-ink font-medium text-bg" : "text-muted"}`}>{t(u === "week" ? "week" : "month")}</button>)}
           </span>
-          <button type="button" onClick={() => setOffset((o) => o - 1)} aria-label={t("prevPeriod")} className="grid size-8 place-items-center rounded-full hover:bg-white/10"><ChevronLeft size={16} /></button>
+          <button type="button" onClick={() => setOffset((o) => o - 1)} aria-label={t("prevPeriod")} className="grid size-8 place-items-center rounded-full hover:bg-ink/10"><ChevronLeft size={16} /></button>
           <span className="flex min-w-[7.5rem] items-center justify-center gap-1.5 whitespace-nowrap">{busy ? <Loader2 size={14} className="animate-spin" /> : <CalendarDays size={15} />} {view.label}</span>
-          <button type="button" onClick={() => setOffset((o) => o + 1)} disabled={offset >= (unit === "week" ? 8 : 3)} aria-label={t("nextPeriod")} className="grid size-8 place-items-center rounded-full hover:bg-white/10 disabled:opacity-30"><ChevronRight size={16} /></button>
+          <button type="button" onClick={() => setOffset((o) => o + 1)} disabled={offset >= (unit === "week" ? 8 : 3)} aria-label={t("nextPeriod")} className="grid size-8 place-items-center rounded-full hover:bg-ink/10 disabled:opacity-30"><ChevronRight size={16} /></button>
         </span>
-        {d.canLogSale && <Link href="/g/finance?tab=books" className="glass-pill h-11 shrink-0 px-4 text-sm text-white"><Plus size={16} /> {t("logSale")}</Link>}
-        <Link href="/today#report" className="glass-pill h-11 shrink-0 px-4 text-sm text-white"><FileText size={16} /> {t("report")}</Link>
+        {d.canLogSale && <Link href="/g/finance?tab=books" className="glass-pill h-11 shrink-0 px-4 text-sm text-ink"><Plus size={16} /> {t("logSale")}</Link>}
+        <Link href="/today#report" className="glass-pill h-11 shrink-0 px-4 text-sm text-ink"><FileText size={16} /> {t("report")}</Link>
       </div>
 
       {/* Glass cards */}

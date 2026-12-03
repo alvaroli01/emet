@@ -16,7 +16,7 @@ export function ThemeToggle({ initial }: { initial: "light" | "dark" }) {
   }
   const label = theme === "dark" ? t("lightMode") : t("darkMode");
   return (
-    <button onClick={flip} aria-label={label} title={label} className="glass-pill grid size-10 place-items-center text-white">
+    <button onClick={flip} aria-label={label} title={label} className="glass-pill grid size-10 place-items-center text-ink">
       {theme === "dark" ? <Sun size={17} /> : <Moon size={17} />}
     </button>
   );
