@@ -178,17 +178,17 @@ export function HomeDashboard({ d }: { d: HomeData }) {
     <div className="fade-in flex min-h-[calc(100dvh-5rem)] flex-col">
       {/* Ask box — "Hey, need help? / Just ask me anything" */}
       <form id="ask" onSubmit={ask} className="mx-auto w-full max-w-2xl pt-2 text-center sm:pt-6">
-        <p className="text-lg font-medium text-white sm:text-xl">{t("needHelp", { name: d.name })} <span aria-hidden>🙋</span></p>
+        <p className="text-lg font-medium text-ink sm:text-xl">{t("needHelp", { name: d.name })} <span aria-hidden>🙋</span></p>
         <label htmlFor="home-ask" className="sr-only">{t("askLabel")}</label>
         <div className="relative mt-1">
           {!q && (
-            <p aria-hidden className="pointer-events-none absolute inset-0 flex items-center justify-center text-[clamp(1.6rem,4vw,2.6rem)] font-normal tracking-tight text-white">
+            <p aria-hidden className="pointer-events-none absolute inset-0 flex items-center justify-center text-[clamp(1.6rem,4vw,2.6rem)] font-normal tracking-tight text-ink">
               <span className="truncate">{typed}</span><span className="ml-0.5 inline-block h-[0.9em] w-[3px] animate-pulse rounded-full bg-brand" />
             </p>
           )}
           <input id="home-ask" value={q} onChange={(e) => setQ(e.target.value)} aria-label={t("askLabel")} autoComplete="off"
-                 className="w-full bg-transparent text-center text-[clamp(1.6rem,4vw,2.6rem)] font-light tracking-tight text-white caret-[#ff6a1a] outline-none focus-visible:outline-none" />
-          {q && <button aria-label={t("askSend")} className="absolute top-1/2 right-0 grid size-11 -translate-y-1/2 place-items-center rounded-full bg-brand text-white"><ArrowUp size={18} /></button>}
+                 className="w-full bg-transparent text-center text-[clamp(1.6rem,4vw,2.6rem)] font-light tracking-tight text-ink caret-[#ff6a1a] outline-none focus-visible:outline-none" />
+          {q && <button aria-label={t("askSend")} className="absolute top-1/2 right-0 grid size-11 -translate-y-1/2 place-items-center rounded-full bg-brand text-ink"><ArrowUp size={18} /></button>}
         </div>
       </form>
 

@@ -1,6 +1,7 @@
 "use client";
 
 import Link from "next/link";
+import { useEffect, useState } from "react";
 import { usePathname } from "next/navigation";
 import { useTranslations } from "next-intl";
 import { LogoMark } from "@/components/summit/logo";
@@ -32,9 +33,10 @@ export function MobileLogo() {
 /** On Today the bar floats transparently over the Bilbao photo; elsewhere it is a glass strip. */
 export function TopBarFrame({ children }: { children: React.ReactNode }) {
   const path = usePathname();
+  const light = useLight();
   const clear = path === "/today";
   return (
-    <header className={`sticky top-0 z-20 flex h-16 items-center gap-3 px-3 sm:px-4 lg:px-6 ${clear ? "force-dark max-sm:bg-gradient-to-b max-sm:from-black/75 max-sm:to-black/35 max-sm:backdrop-blur-xl" : "border-b border-line bg-bg/80 backdrop-blur-2xl"}`}>
+    <header className={`sticky top-0 z-20 flex h-16 items-center gap-3 px-3 sm:px-4 lg:px-6 ${clear && light ? "max-sm:bg-bg/70 max-sm:backdrop-blur-xl" : clear ? "force-dark max-sm:bg-gradient-to-b max-sm:from-black/75 max-sm:to-black/35 max-sm:backdrop-blur-xl" : "border-b border-line bg-bg/80 backdrop-blur-2xl"}`}>
       {children}
     </header>
   );
@@ -60,21 +62,37 @@ const PHOTOS: [RegExp, string][] = [
   [/^\/$/, "/img/sections/overview.jpg"],
 ];
 
+/** Follows the light/dark switch (data-theme on <html>) so the photo can change with it. */
+function useLight() {
+  const [light, setLight] = useState(false);
+  useEffect(() => {
+    const el = document.documentElement, read = () => setLight(el.dataset.theme === "light");
+    read();
+    const obs = new MutationObserver(read);
+    obs.observe(el, { attributes: true, attributeFilter: ["data-theme"] });
+    return () => obs.disconnect();
+  }, []);
+  return light;
+}
+
 export function Backdrop() {
   const path = usePathname();
-  const src = PHOTOS.find(([re]) => re.test(path))?.[1];
-  if (!src) return null;
+  const light = useLight();
+  const dark = PHOTOS.find(([re]) => re.test(path))?.[1];
+  if (!dark) return null;
+  // Light theme: a bright daytime photo of the same subject (night → day)
+  const src = !light ? dark : dark === "/img/bilbao-night.jpg" ? "/img/bilbao-day.jpg" : dark.replace("/img/sections/", "/img/sections/light/");
   const today = path === "/today";
   // Finance is all numbers and charts: its photo is softened and darker so nothing competes with them
   const calm = path.startsWith("/g/finance");
   return (
     <div aria-hidden className="pointer-events-none fixed inset-0 -z-10">
       {/* eslint-disable-next-line @next/next/no-img-element -- decorative full-screen backdrop */}
-      <img key={src} src={src} alt="" decoding="async" className={`size-full object-cover ${today ? "object-[60%_40%]" : "object-center"} ${calm ? "scale-105 blur-[6px]" : ""}`} />
+      <img key={src} src={src} alt="" decoding="async" onError={(e) => { if (e.currentTarget.src !== new URL(dark, location.href).href) e.currentTarget.src = dark; }} className={`size-full object-cover ${today ? "object-[60%_40%]" : "object-center"} ${calm ? "scale-105 blur-[6px]" : ""}`} />
       {today ? (
         <>
-          <div className="absolute inset-0 bg-[radial-gradient(120%_80%_at_50%_10%,transparent_0%,rgb(8_8_10/0.55)_55%,rgb(8_8_10/0.92)_100%)]" />
-          <div className="absolute inset-x-0 bottom-0 h-2/3 bg-gradient-to-t from-[#08080a] via-[#08080a]/70 to-transparent" />
+          <div className="absolute inset-0 bg-[radial-gradient(120%_80%_at_50%_10%,transparent_0%,rgb(var(--shade)/0.55)_55%,rgb(var(--shade)/0.92)_100%)]" />
+          <div className="absolute inset-x-0 bottom-0 h-2/3 bg-gradient-to-t from-[rgb(var(--shade))] via-[rgb(var(--shade)/0.7)] to-transparent" />
         </>
       ) : (
         // Work pages hold more text, so the photo is dimmer and fades out further down the page
