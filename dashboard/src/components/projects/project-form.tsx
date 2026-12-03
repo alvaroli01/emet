@@ -22,7 +22,7 @@ export function ProjectForm({ project, people, onClose }: { project?: Project & 
   const supabase = useMemo(() => createClient(), []);
   const [f, setF] = useState({
     name: project?.name ?? "", description: project?.description ?? "", goal: project?.goal != null ? String(project.goal) : "",
-    starts_on: project?.starts_on ?? "", ends_on: project?.ends_on ?? "", status: project?.status ?? "planning", color: project?.color ?? COLORS[0],
+    starts_on: project?.starts_on ?? "", ends_on: project?.ends_on ?? "", event_on: project?.event_on ?? "", status: project?.status ?? "planning", color: project?.color ?? COLORS[0],
   });
   const [chosen, setChosen] = useState<Set<string>>(new Set(project?.memberIds ?? []));
   // Icon: a photo (≤ 2 MB) shown on the project's cards and page
@@ -57,7 +57,7 @@ export function ProjectForm({ project, people, onClose }: { project?: Project & 
     if (!f.name.trim()) return;
     setBusy(true);
     const row = { name: f.name.trim(), description: f.description.trim() || null, goal: f.goal ? Number(f.goal) : null,
-                  starts_on: f.starts_on || null, ends_on: f.ends_on || null, status: f.status, color: f.color };
+                  starts_on: f.starts_on || null, ends_on: f.ends_on || null, event_on: f.event_on || null, status: f.status, color: f.color };
     let id = project?.id;
     if (id) {
       const { error } = await supabase.from("projects").update(row).eq("id", id);
@@ -104,10 +104,11 @@ export function ProjectForm({ project, people, onClose }: { project?: Project & 
         </div>
         <label className="block"><span className="mb-1 block text-sm font-medium">{t("form.name")}</span><input required maxLength={80} value={f.name} onChange={set("name")} className={field} /></label>
         <label className="block"><span className="mb-1 block text-sm font-medium">{t("form.description")}</span><textarea rows={2} value={f.description} onChange={set("description")} className={field} /></label>
-        <div className="grid gap-3 sm:grid-cols-3">
+        <div className="grid gap-3 sm:grid-cols-2">
           <label className="block"><span className="mb-1 block text-sm font-medium">{t("form.goal")}</span><input type="number" min={0} step="1" inputMode="decimal" value={f.goal} onChange={set("goal")} className={field} placeholder="2000" /></label>
           <label className="block"><span className="mb-1 block text-sm font-medium">{t("form.start")}</span><input type="date" value={f.starts_on} onChange={set("starts_on")} className={field} /></label>
           <label className="block"><span className="mb-1 block text-sm font-medium">{t("form.end")}</span><input type="date" value={f.ends_on} onChange={set("ends_on")} className={field} /></label>
+          <label className="block"><span className="mb-1 block text-sm font-medium">{t("form.event")}</span><input type="date" value={f.event_on} onChange={set("event_on")} className={field} /></label>
         </div>
         <div className="flex flex-wrap items-end gap-4">
           <label className="block"><span className="mb-1 block text-sm font-medium">{t("form.status")}</span>

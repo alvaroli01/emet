@@ -5,7 +5,7 @@ import type { ProjectCard } from "@/components/projects/my-projects";
 /** My Projects: only the projects I'm a member of. all = every project (leaders' tool in Team Leader). */
 export async function loadMyProjects(supabase: SupabaseClient, meId: string, all = false): Promise<ProjectCard[]> {
   const mine = all ? null : ((await supabase.from("project_members").select("project_id").eq("user_id", meId)).data ?? []).map((r) => r.project_id as string);
-  let q = supabase.from("projects").select("id, name, description, status, starts_on, ends_on, goal, color, icon_path, project_members(count)").order("created_at", { ascending: false });
+  let q = supabase.from("projects").select("id, name, description, status, starts_on, ends_on, event_on, goal, color, icon_path, project_members(count)").order("created_at", { ascending: false });
   if (mine) q = q.in("id", mine.length ? mine : ["00000000-0000-0000-0000-000000000000"]);
   const { data: rows } = await q;
   // Icons are private files: one batch of 1-hour links

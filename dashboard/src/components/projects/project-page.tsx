@@ -3,7 +3,7 @@
 import { useState } from "react";
 import { useRouter } from "next/navigation";
 import { useLocale, useTranslations } from "next-intl";
-import { CalendarDays, Pencil, Trash2, Users } from "lucide-react";
+import { CalendarDays, PartyPopper, Pencil, Trash2, Users } from "lucide-react";
 import { Avatar } from "@/components/ui";
 import { useToast } from "@/components/toast";
 import { createClient } from "@/lib/supabase/client";
@@ -20,7 +20,7 @@ import { ProjectLeads, type ProjectLead, type ProjectPlace } from "./project-lea
 import { ProjectInvites, type ProjectInvite } from "./project-invites";
 import { ProjectCustomers, type Customer } from "./project-customers";
 
-export type Project = { id: string; name: string; description: string | null; status: "planning" | "live" | "closed"; starts_on: string | null; ends_on: string | null; goal: number | null; color: string; icon_path?: string | null; icon_url?: string | null };
+export type Project = { id: string; name: string; description: string | null; status: "planning" | "live" | "closed"; starts_on: string | null; ends_on: string | null; event_on?: string | null; goal: number | null; color: string; icon_path?: string | null; icon_url?: string | null };
 export type ProjectLink = { id: string; title: string; url: string; created_by: string | null; created_at: string };
 export type ProjectUpdate = { id: string; body: string; created_by: string | null; created_at: string };
 export type ProjectFile = { id: string; name: string; size: number; mime: string; path: string; uploaded_by: string | null; created_at: string };
@@ -85,6 +85,7 @@ export function ProjectPage({ project, memberIds, people, meId, isLeader, canInv
                   {[project.starts_on && shortDate(project.starts_on, locale), project.ends_on && shortDate(project.ends_on, locale)].filter(Boolean).join(" → ")}
                 </span>
               )}
+              {project.event_on && <span className="flex items-center gap-1 rounded-full bg-brand/15 px-2 py-0.5 font-semibold text-ink"><PartyPopper size={13} /> {t("eventOn", { date: shortDate(project.event_on, locale) })}</span>}
               {left !== null && project.status !== "closed" && (
                 <span className={left < 0 ? "text-bad-text" : ""}>{left < 0 ? t("overdue", { n: -left }) : t("daysLeft", { n: left })}</span>
               )}

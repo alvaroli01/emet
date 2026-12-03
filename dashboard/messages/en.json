@@ -2963,6 +2963,7 @@
     "empty": "You’re not in any project yet — team leaders add you.",
     "emptyLeader": "No projects yet. Create the first one and choose its people.",
     "daysLeft": "{n, plural, one {# day left} other {# days left}}",
+    "eventOn": "Event: {date}",
     "overdue": "{n, plural, one {# day over} other {# days over}}",
     "goal": "Goal",
     "goalOf": "{done} of {goal}",
@@ -3000,6 +3001,7 @@
       "goal": "Goal (€ revenue)",
       "start": "Start",
       "end": "Deadline",
+      "event": "Event date (optional)",
       "status": "Status",
       "color": "Colour",
       "people": "People ({n})"

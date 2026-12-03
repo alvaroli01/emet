@@ -20,7 +20,7 @@ export default async function ProjectRoute({ params, searchParams }: { params: P
   // Old task links (?tab=tasks) open the project on the Tasks page
   if (tab === "tasks") redirect(`/tasks?view=project&project=${id}`);
   const { data: project } = await supabase.from("projects")
-    .select("id, name, description, status, starts_on, ends_on, goal, color, icon_path").eq("id", id).maybeSingle<Project>();
+    .select("id, name, description, status, starts_on, ends_on, event_on, goal, color, icon_path").eq("id", id).maybeSingle<Project>();
   if (!project) notFound();
   if (project.icon_path) project.icon_url = (await supabase.storage.from("projects").createSignedUrl(project.icon_path, 3600)).data?.signedUrl ?? null;
 

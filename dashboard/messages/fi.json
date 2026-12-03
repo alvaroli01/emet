@@ -2963,6 +2963,7 @@
     "empty": "Et ole vielä missään projektissa – tiiminvetäjät lisäävät sinut.",
     "emptyLeader": "Ei vielä projekteja. Luo ensimmäinen ja valitse sen ihmiset.",
     "daysLeft": "{n, plural, one {# päivä jäljellä} other {# päivää jäljellä}}",
+    "eventOn": "Tapahtuma: {date}",
     "overdue": "{n, plural, one {# päivä myöhässä} other {# päivää myöhässä}}",
     "goal": "Tavoite",
     "goalOf": "{done} / {goal}",
@@ -3000,6 +3001,7 @@
       "goal": "Tavoite (€ myyntiä)",
       "start": "Alku",
       "end": "Määräaika",
+      "event": "Tapahtuman päivä (valinnainen)",
       "status": "Tila",
       "color": "Väri",
       "people": "Ihmiset ({n})"
