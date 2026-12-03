@@ -90,27 +90,6 @@ function ChannelStrip({ rows, labels }: { rows: { label: string; days: number[] 
   );
 }
 
-/** Money per day as stacked yellow blocks (like the heart-rate columns). */
-function BlockColumns({ values, labels }: { values: number[]; labels: string[] }) {
-  const days = labels;
-  const max = Math.max(1, ...values);
-  return (
-    <div className="mt-3 grid gap-1.5" style={{ gridTemplateColumns: `repeat(${values.length}, minmax(0, 1fr))` }}>
-      {values.map((v, i) => {
-        const filled = v ? Math.max(1, Math.round((v / max) * 6)) : 0;
-        return (
-          <div key={i} className="flex flex-col items-center gap-1">
-            <div className="flex h-24 w-full flex-col-reverse gap-[3px]" title={`${days[i]}: ${v}`}>
-              {Array.from({ length: 6 }, (_, k) => <span key={k} className={`h-full rounded-[4px] ${k < filled ? "bg-[#ffc23d] shadow-[0_0_10px_rgb(255_194_61/0.35)]" : "bg-surface-2"}`} />)}
-            </div>
-            <span className="text-[10px] text-muted">{days[i]}</span>
-          </div>
-        );
-      })}
-    </div>
-  );
-}
-
 /** Speedometer-style gauge: tick marks around a half circle, filled up to the goal %. */
 function Gauge({ pct, label, small = false }: { pct: number; label: string; small?: boolean }) {
   const ticks = 46;
@@ -261,10 +240,15 @@ export function HomeDashboard({ d }: { d: HomeData }) {
               <Link href={`/team/${d.meId}`} className="-mr-2 flex min-h-9 items-center gap-0.5 px-2 text-xs font-medium text-muted hover:text-ink">{t("seeAll")} <ArrowUpRight size={13} /></Link>
             </div>
           </Card>
-          <Card icon={<Coins size={19} />} title={t("money")} note={view.note} className="sm:col-span-2 lg:col-span-1">
-            <BlockColumns values={view.money.days} labels={view.labels} />
-            <p className="readout mt-2 text-3xl">{eur(view.money.week, locale)}</p>
-            <p className="flex items-center gap-1 text-xs text-muted"><span className="text-[#ff7a2e]">●</span> {t("moneyNote")}</p>
+          <Card icon={<Coins size={19} />} title={t("money")} className="sm:col-span-2 lg:col-span-1">
+            <Link href="/g/finance" className="mt-1 block rounded-2xl bg-surface-2 px-3 py-2.5 transition-[filter] hover:brightness-125">
+              <p className="text-xs text-muted">{t("moneyNow")}</p>
+              <p className="readout text-3xl">{eur(d.goal.cash, locale)}</p>
+            </Link>
+            <Link href="/g/finance" className="mt-2 block rounded-2xl bg-surface-2 px-3 py-2.5 transition-[filter] hover:brightness-125">
+              <p className="text-xs text-muted">{t("earned")}</p>
+              <p className="readout text-3xl">{eur(d.goal.revenue, locale)}</p>
+            </Link>
           </Card>
 
           {/* Team this week: who's in, who to check on, what's stuck */}
@@ -343,12 +327,11 @@ export function HomeDashboard({ d }: { d: HomeData }) {
             ))}
           </div>
           {/* Gauge sits in the corner so the mountain stays visible in the middle */}
-          <div className="pointer-events-none absolute bottom-[104px] left-3 w-[170px] rounded-3xl bg-black/35 p-2 backdrop-blur-md">
+          <div className="pointer-events-none absolute bottom-20 left-3 w-[170px] rounded-3xl bg-black/35 p-2 backdrop-blur-md">
             <Gauge pct={d.goal.pct} label={t("toSummit")} small />
           </div>
           <div className="pointer-events-none absolute inset-x-4 bottom-5 text-left">
-            <p className="flex items-center gap-1.5 text-lg font-medium text-white"><Target size={17} /> <span className="text-sm text-white/80">{t("earned")}</span> {eur(d.goal.revenue, locale)} <span className="text-white/80">/ {eur(d.goal.goal, locale)}</span></p>
-            <p className="mt-0.5 text-sm text-white"><span className="text-white/80">{t("moneyNow")}</span> <b className="readout">{eur(d.goal.cash, locale)}</b></p>
+            <p className="flex items-center gap-1.5 text-lg font-medium text-white"><Target size={17} /> {eur(d.goal.revenue, locale)} <span className="text-white/80">/ {eur(d.goal.goal, locale)}</span></p>
             <p className="mt-0.5 text-xs text-white/85">{t("daysLeft", { count: d.goal.daysLeft })}</p>
           </div>
         </section>
