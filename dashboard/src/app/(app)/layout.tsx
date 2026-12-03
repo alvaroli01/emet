@@ -59,6 +59,7 @@ export default async function AppLayout({ children }: { children: React.ReactNod
             <span className="hidden sm:contents"><SyncIndicator /></span>
             <OfficePill meId={me.id} />
             <StartOnToday />
+            <ThemeToggle initial={(await cookies()).get("emet-theme")?.value === "light" ? "light" : "dark"} />
             <NotificationsBell meId={me.id} />
             <HeaderRecord />
             <UserMenu name={me.full_name} avatar={me.avatar_url} profileId={me.id}
