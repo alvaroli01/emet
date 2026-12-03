@@ -133,7 +133,7 @@ export default async function TodayPage() {
     points: pointTotals(myPoints.data ?? []),
     activity,
     money: { days: moneyDays, week: moneyDays.reduce((a, b) => a + b, 0) },
-    goal: { revenue: all.revenue, goal: GOAL.revenue, pct: revPct, daysLeft: p.daysLeft, nextCampAt: nextCamp ? nextCamp.amount / GOAL.revenue : null,
+    goal: { revenue: all.revenue, cash: all.revenue - all.expenses, goal: GOAL.revenue, pct: revPct, daysLeft: p.daysLeft, nextCampAt: nextCamp ? nextCamp.amount / GOAL.revenue : null,
             teams: groups.map((g) => ({ slug: g.slug, color: g.color, label: tg(g.slug), mine: g.id === me.group_id })) },
     team: { late: lateTeam, blockers: blockers.count ?? 0 },
     focus: { score: focusScore, dueToday: dueToday.length, late: overdue.length, doneWeek: doneWeekMine },

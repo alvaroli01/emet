@@ -2519,6 +2519,8 @@
     "toSummit": "Zum Gipfel",
     "goalAria": "Unser Aufstieg: {pct} % des 28.000-€-Ziels",
     "daysLeft": "{count, plural, one {Noch # Tag} other {Noch # Tage}} · Juni 2027",
+    "earned": "Insgesamt eingenommen:",
+    "moneyNow": "Geld, das wir jetzt haben:",
     "photoCredit": "Bilbao bei Nacht — Foto: Adrian Villa / Unsplash",
     "channels": {
       "stall": "Stand",

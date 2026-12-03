@@ -22,7 +22,7 @@ export type HomeData = {
   points: Record<PointKind, number>;
   activity: { active: number; total: number; days: number[]; top: { id: string; name: string; avatar: string | null; n: number }[]; quiet: { id: string; name: string; avatar: string | null }[] };
   money: { days: number[]; week: number };
-  goal: { revenue: number; goal: number; pct: number; daysLeft: number; nextCampAt: number | null; teams: { slug: string; color: string; label: string; mine: boolean }[] };
+  goal: { revenue: number; cash: number; goal: number; pct: number; daysLeft: number; nextCampAt: number | null; teams: { slug: string; color: string; label: string; mine: boolean }[] };
   team: { late: number; blockers: number };
   focus: { score: number | null; dueToday: number; late: number; doneWeek: number };
   calendar: { today: string; days: string[]; items: CalendarItem[] };
@@ -343,11 +343,12 @@ export function HomeDashboard({ d }: { d: HomeData }) {
             ))}
           </div>
           {/* Gauge sits in the corner so the mountain stays visible in the middle */}
-          <div className="pointer-events-none absolute bottom-20 left-3 w-[170px] rounded-3xl bg-black/35 p-2 backdrop-blur-md">
+          <div className="pointer-events-none absolute bottom-[104px] left-3 w-[170px] rounded-3xl bg-black/35 p-2 backdrop-blur-md">
             <Gauge pct={d.goal.pct} label={t("toSummit")} small />
           </div>
           <div className="pointer-events-none absolute inset-x-4 bottom-5 text-left">
-            <p className="flex items-center gap-1.5 text-lg font-medium text-white"><Target size={17} /> {eur(d.goal.revenue, locale)} <span className="text-white/80">/ {eur(d.goal.goal, locale)}</span></p>
+            <p className="flex items-center gap-1.5 text-lg font-medium text-white"><Target size={17} /> <span className="text-sm text-white/80">{t("earned")}</span> {eur(d.goal.revenue, locale)} <span className="text-white/80">/ {eur(d.goal.goal, locale)}</span></p>
+            <p className="mt-0.5 text-sm text-white"><span className="text-white/80">{t("moneyNow")}</span> <b className="readout">{eur(d.goal.cash, locale)}</b></p>
             <p className="mt-0.5 text-xs text-white/85">{t("daysLeft", { count: d.goal.daysLeft })}</p>
           </div>
         </section>

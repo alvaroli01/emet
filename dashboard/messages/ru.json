@@ -2519,6 +2519,8 @@
     "toSummit": "К вершине",
     "goalAria": "Наш подъём: {pct}% от цели в 28 000 €",
     "daysLeft": "{count, plural, one {Остался # день} few {Осталось # дня} many {Осталось # дней} other {Осталось # дня}} · июнь 2027",
+    "earned": "Заработано всего:",
+    "moneyNow": "Деньги сейчас:",
     "photoCredit": "Бильбао ночью — фото: Adrian Villa / Unsplash",
     "channels": {
       "stall": "Стенд",

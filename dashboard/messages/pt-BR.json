@@ -2519,6 +2519,8 @@
     "toSummit": "Rumo ao cume",
     "goalAria": "Nossa subida: {pct}% da meta de 28.000 €",
     "daysLeft": "{count, plural, one {Falta # dia} other {Faltam # dias}} · junho de 2027",
+    "earned": "Ganho no total:",
+    "moneyNow": "Dinheiro que temos agora:",
     "photoCredit": "Bilbao à noite — foto: Adrian Villa / Unsplash",
     "channels": {
       "stall": "Banca",

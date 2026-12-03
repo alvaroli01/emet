@@ -2519,6 +2519,8 @@
     "toSummit": "Huipulle",
     "goalAria": "Nousumme: {pct} % 28 000 euron tavoitteesta",
     "daysLeft": "{count, plural, one {# päivä jäljellä} other {# päivää jäljellä}} · kesäkuu 2027",
+    "earned": "Ansaittu yhteensä:",
+    "moneyNow": "Rahaa nyt:",
     "photoCredit": "Bilbao yöllä — kuva: Adrian Villa / Unsplash",
     "channels": {
       "stall": "Kojuni",

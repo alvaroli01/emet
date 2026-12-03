@@ -2519,6 +2519,8 @@
     "toSummit": "To the summit",
     "goalAria": "Our climb: {pct}% of the €28,000 goal",
     "daysLeft": "{count, plural, one {# day left} other {# days left}} · June 2027",
+    "earned": "Earned in total:",
+    "moneyNow": "Money we have now:",
     "photoCredit": "Bilbao at night — photo: Adrian Villa / Unsplash",
     "channels": {
       "stall": "Stall",
