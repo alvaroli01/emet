@@ -1,13 +1,14 @@
 import type { Metadata, Viewport } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
 import { NextIntlClientProvider } from "next-intl";
+import { cookies } from "next/headers";
 import { getLocale } from "next-intl/server";
 import { ToastProvider } from "@/components/toast";
 import "./globals.css";
 
 
-// Geist: the clean geometric sans of modern dashboards (covers Russian); Geist Mono for small data labels
-const geist = Geist({ subsets: ["latin", "latin-ext", "cyrillic"], variable: "--font-geist", display: "swap" });
+// Geist: the clean geometric sans of modern dashboards; Geist Mono for small data labels
+const geist = Geist({ subsets: ["latin", "latin-ext"], variable: "--font-geist", display: "swap" });
 const geistMono = Geist_Mono({ subsets: ["latin"], variable: "--font-geist-mono", display: "swap" });
 
 export const metadata: Metadata = {
@@ -25,12 +26,13 @@ export const viewport: Viewport = {
 
 export default async function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
   const locale = await getLocale();
+  const theme = (await cookies()).get("emet-theme")?.value === "light" ? "light" : "dark";
   return (
     <html
       lang={locale}
       className={`${geist.variable} ${geistMono.variable}`}
-      // Dark only: the light theme was removed (2026-10-15), so an old "emet-theme" cookie is ignored
-      data-theme="dark"
+      // Light or dark, from the switch in the top bar (cookie "emet-theme"); dark by default
+      data-theme={theme}
     >
       <body>
         <NextIntlClientProvider>

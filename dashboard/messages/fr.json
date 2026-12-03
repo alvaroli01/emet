@@ -36,6 +36,8 @@
     "agency": "Agence"
   },
   "shell": {
+    "lightMode": "Mode clair",
+    "darkMode": "Mode sombre",
     "noGroupYet": "Pas encore de groupe",
     "logOut": "Se déconnecter",
     "sync": {
@@ -2965,6 +2967,7 @@
     "emptyLeader": "Aucun projet pour l’instant. Crée le premier et choisis son équipe.",
     "daysLeft": "{n, plural, one {# jour restant} other {# jours restants}}",
     "eventOn": "Événement : {date}",
+    "eventDone": "Événement passé · {date}",
     "overdue": "{n, plural, one {# jour de retard} other {# jours de retard}}",
     "goal": "Objectif",
     "goalOf": "{done} sur {goal}",

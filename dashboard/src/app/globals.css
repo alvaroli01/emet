@@ -176,7 +176,7 @@ p, li { text-wrap: pretty; }
 /* The I/O four-colour gradient as text fill */
 .io-text { background: var(--io-gradient); -webkit-background-clip: text; background-clip: text; color: transparent; }
 
-/* Long German / Finnish / Russian words must wrap instead of breaking the layout */
+/* Long German / Finnish words must wrap instead of breaking the layout */
 h1, h2, h3, p, label, li, td { overflow-wrap: break-word; hyphens: auto; }
 /* In the base layer, so a utility like whitespace-normal on a button can override it (unlayered CSS beats every Tailwind class) */
 @layer base { button { white-space: nowrap; } }

@@ -36,6 +36,8 @@
     "agency": "Agency"
   },
   "shell": {
+    "lightMode": "Light mode",
+    "darkMode": "Dark mode",
     "noGroupYet": "No group yet",
     "logOut": "Log out",
     "sync": {
@@ -2965,6 +2967,7 @@
     "emptyLeader": "No projects yet. Create the first one and choose its people.",
     "daysLeft": "{n, plural, one {# day left} other {# days left}}",
     "eventOn": "Event: {date}",
+    "eventDone": "Event happened · {date}",
     "overdue": "{n, plural, one {# day over} other {# days over}}",
     "goal": "Goal",
     "goalOf": "{done} of {goal}",

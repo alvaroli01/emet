@@ -85,7 +85,7 @@ export function ProjectPage({ project, memberIds, people, meId, isLeader, canInv
                   {[project.starts_on && shortDate(project.starts_on, locale), project.ends_on && shortDate(project.ends_on, locale)].filter(Boolean).join(" → ")}
                 </span>
               )}
-              {project.event_on && <span className="flex items-center gap-1 rounded-full bg-brand/15 px-2 py-0.5 font-semibold text-ink"><PartyPopper size={13} /> {t("eventOn", { date: shortDate(project.event_on, locale) })}</span>}
+              {project.event_on && <span className="flex items-center gap-1 rounded-full bg-brand/15 px-2 py-0.5 font-semibold text-ink"><PartyPopper size={13} /> {t(project.event_on < today ? "eventDone" : "eventOn", { date: shortDate(project.event_on, locale) })}</span>}
               {left !== null && project.status !== "closed" && project.status !== "postponed" && (
                 <span className={left < 0 ? "text-bad-text" : ""}>{left < 0 ? t("overdue", { n: -left }) : t("daysLeft", { n: left })}</span>
               )}

@@ -36,6 +36,8 @@
     "agency": "Toimisto"
   },
   "shell": {
+    "lightMode": "Vaalea tila",
+    "darkMode": "Tumma tila",
     "noGroupYet": "Ei vielä ryhmää",
     "logOut": "Kirjaudu ulos",
     "sync": {
@@ -2965,6 +2967,7 @@
     "emptyLeader": "Ei vielä projekteja. Luo ensimmäinen ja valitse sen ihmiset.",
     "daysLeft": "{n, plural, one {# päivä jäljellä} other {# päivää jäljellä}}",
     "eventOn": "Tapahtuma: {date}",
+    "eventDone": "Tapahtuma pidetty · {date}",
     "overdue": "{n, plural, one {# päivä myöhässä} other {# päivää myöhässä}}",
     "goal": "Tavoite",
     "goalOf": "{done} / {goal}",

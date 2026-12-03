@@ -1,4 +1,4 @@
-export const LOCALES = ["en", "es", "de", "fr", "fi", "pt-BR", "ru"] as const;
+export const LOCALES = ["en", "es", "de", "fr", "fi", "pt-BR"] as const;
 export type Locale = (typeof LOCALES)[number];
 export const DEFAULT_LOCALE: Locale = "en";
 export const LOCALE_COOKIE = "emet-locale";
@@ -11,7 +11,6 @@ export const LOCALE_NAMES: Record<Locale, string> = {
   fr: "Français",
   fi: "Suomi",
   "pt-BR": "Português (Brasil)",
-  ru: "Русский",
 };
 
 export function isLocale(v: unknown): v is Locale {

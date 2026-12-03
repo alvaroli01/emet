@@ -35,6 +35,9 @@ export async function GET(request: NextRequest) {
   // Workspace automation: repeating tasks, "due tomorrow" reminders, subscription charges, Monday training-leader reminders, Sunday "who leads training next week" for everyone, the Friday report
   const [{ data: repeated }, { data: reminders }, { data: subscriptions }, { data: trainingLeads }, { data: trainingWeek }] = await Promise.all([
     db.rpc("run_recurring"), db.rpc("notify_due_tomorrow"), db.rpc("run_subscriptions"), db.rpc("notify_training_leaders"), db.rpc("notify_training_week")]);
+  // Events close themselves the day after their date (the page then shows "Event happened")
+  const madridDay = new Date().toLocaleDateString("en-CA", { timeZone: "Europe/Madrid" });
+  const { data: eventsClosed } = await db.from("projects").update({ status: "closed" }).lt("event_on", madridDay).in("status", ["planning", "live"]).select("id");
   let report: string | null = null;
   const madrid = new Date(new Date().toLocaleString("en-US", { timeZone: "Europe/Madrid" }));
   if (madrid.getDay() === 5) {
@@ -62,5 +65,5 @@ export async function GET(request: NextRequest) {
         data: { title: "MiroFish (Marketing → Prediction agent) is not answering — check the Azure VM \"mirofish\" (portal.azure.com, group emet-mirofish)" }, dedupe: `mirofish-down:${day}` })));
     }
   }
-  return NextResponse.json({ ok: true, groups: count, ms, audioRemoved: removed, docsMarked, repeated, reminders, subscriptions, trainingLeads, trainingWeek, report, books, snapshot, archive, mirofish, at: new Date().toISOString() });
+  return NextResponse.json({ ok: true, groups: count, ms, audioRemoved: removed, docsMarked, repeated, reminders, subscriptions, trainingLeads, trainingWeek, report, books, snapshot, archive, mirofish, eventsClosed: eventsClosed?.length ?? 0, at: new Date().toISOString() });
 }

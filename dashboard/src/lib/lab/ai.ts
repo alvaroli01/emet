@@ -11,7 +11,7 @@ export { call, type Fail };
 export type Source = { title: string; url: string };
 export type Research = { notes: string; sources: Source[] };
 
-export const LANG: Record<string, string> = { en: "English", es: "Spanish", de: "German", fr: "French", fi: "Finnish", "pt-BR": "Brazilian Portuguese", ru: "Russian" };
+export const LANG: Record<string, string> = { en: "English", es: "Spanish", de: "German", fr: "French", fi: "Finnish", "pt-BR": "Brazilian Portuguese" };
 
 export const CONTEXT = `Team: emet, 15 university students (LEINN Internacional, Mondragon University, Spain), 5 groups (leaders, finance, customer, marketing, communications).
 Goal: €28,000 revenue and €15,000 profit by 30 June 2027 (about 8 months from October 2026), minimum 50% margin.

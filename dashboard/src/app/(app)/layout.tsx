@@ -14,6 +14,8 @@ import { StartOnToday } from "@/components/shell/start-on-today";
 import { CommandPalette, SearchButton } from "@/components/workspace/command-palette";
 import { DailyBrief } from "@/components/workspace/daily-brief";
 import { Presence } from "@/components/workspace/presence";
+import { ThemeToggle } from "@/components/shell/theme-toggle";
+import { cookies } from "next/headers";
 
 export default async function AppLayout({ children }: { children: React.ReactNode }) {
   const t = await getTranslations("shell");
@@ -33,6 +35,7 @@ export default async function AppLayout({ children }: { children: React.ReactNod
             {(projects ?? []).map((p) => <Link key={p.id} href={`/projects/${p.id}`} className="glass-pill shrink-0 rounded-full px-3.5 py-1.5 text-sm font-medium text-white">{p.name}</Link>)}
           </nav>
           <div className="flex items-center gap-1 sm:gap-1.5">
+            <ThemeToggle initial={(await cookies()).get("emet-theme")?.value === "light" ? "light" : "dark"} />
             <NotificationsBell meId={me.id} />
             <UserMenu name={me.full_name} avatar={me.avatar_url} profileId={me.id} subtitle="Ollin" />
           </div>

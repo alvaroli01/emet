@@ -10,7 +10,7 @@ import { scheduleRange, buildMySchedule, scheduleLines } from "@/lib/my-schedule
 import { loadMyNotionDeadlinesFast, notionContext } from "@/lib/notion/server";
 
 export const maxDuration = 60;
-const LANG: Record<string, string> = { en: "English", es: "Spanish", de: "German", fr: "French", fi: "Finnish", "pt-BR": "Brazilian Portuguese", ru: "Russian" };
+const LANG: Record<string, string> = { en: "English", es: "Spanish", de: "German", fr: "French", fi: "Finnish", "pt-BR": "Brazilian Portuguese" };
 
 /**
  * Ask emet: answers questions from the team's own data, with the asker's free Groq key.

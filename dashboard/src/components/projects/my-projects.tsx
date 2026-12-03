@@ -37,7 +37,7 @@ export function MyProjects({ projects, canCreate = false, people = [], today, ti
                   <span className={`shrink-0 rounded-full px-2 py-0.5 text-[11px] font-semibold ${STATUS_STYLE[p.status]}`}>{t(`status.${p.status}`)}</span>
                 </div>
                 {p.description && <p className="mt-1 line-clamp-2 text-xs text-muted">{p.description}</p>}
-                {p.event_on && <p className="mt-2 flex items-center gap-1 text-xs font-semibold"><PartyPopper size={12} /> {t("eventOn", { date: shortDate(p.event_on, locale) })}</p>}
+                {p.event_on && <p className="mt-2 flex items-center gap-1 text-xs font-semibold"><PartyPopper size={12} /> {t(p.event_on < today ? "eventDone" : "eventOn", { date: shortDate(p.event_on, locale) })}</p>}
                 {pct !== null && (
                   <div className="mt-3">
                     <div className="h-1.5 overflow-hidden rounded-full bg-line"><div className="h-full rounded-full" style={{ width: `${Math.max(pct * 100, 2)}%`, background: p.color }} /></div>
