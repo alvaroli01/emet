@@ -112,7 +112,7 @@ export function ProjectForm({ project, people, onClose }: { project?: Project & 
         </div>
         <div className="flex flex-wrap items-end gap-4">
           <label className="block"><span className="mb-1 block text-sm font-medium">{t("form.status")}</span>
-            <select value={f.status} onChange={set("status")} className={field}>{(["planning", "live", "closed"] as const).map((s) => <option key={s} value={s}>{t(`status.${s}`)}</option>)}</select></label>
+            <select value={f.status} onChange={set("status")} className={field}>{(["planning", "live", "postponed", "closed"] as const).map((s) => <option key={s} value={s}>{t(`status.${s}`)}</option>)}</select></label>
           <fieldset><legend className="mb-1 text-sm font-medium">{t("form.color")}</legend>
             <div className="flex gap-1.5">{COLORS.map((c) => (
               <button key={c} type="button" onClick={() => setF({ ...f, color: c })} aria-label={c} aria-pressed={f.color === c}

@@ -46,7 +46,7 @@ export function MyProjects({ projects, canCreate = false, people = [], today, ti
                 )}
                 <p className="mt-3 flex items-center gap-3 text-xs text-muted">
                   <span className="flex items-center gap-1"><Users size={12} /> {p.members}</span>
-                  {left !== null && p.status !== "closed" && <span className={left < 0 ? "text-bad-text" : ""}>{left < 0 ? t("overdue", { n: -left }) : t("daysLeft", { n: left })}</span>}
+                  {left !== null && p.status !== "closed" && p.status !== "postponed" && <span className={left < 0 ? "text-bad-text" : ""}>{left < 0 ? t("overdue", { n: -left }) : t("daysLeft", { n: left })}</span>}
                 </p>
               </Link>
             );

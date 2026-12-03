@@ -20,7 +20,7 @@ import { ProjectLeads, type ProjectLead, type ProjectPlace } from "./project-lea
 import { ProjectInvites, type ProjectInvite } from "./project-invites";
 import { ProjectCustomers, type Customer } from "./project-customers";
 
-export type Project = { id: string; name: string; description: string | null; status: "planning" | "live" | "closed"; starts_on: string | null; ends_on: string | null; event_on?: string | null; goal: number | null; color: string; icon_path?: string | null; icon_url?: string | null };
+export type Project = { id: string; name: string; description: string | null; status: "planning" | "live" | "postponed" | "closed"; starts_on: string | null; ends_on: string | null; event_on?: string | null; goal: number | null; color: string; icon_path?: string | null; icon_url?: string | null };
 export type ProjectLink = { id: string; title: string; url: string; created_by: string | null; created_at: string };
 export type ProjectUpdate = { id: string; body: string; created_by: string | null; created_at: string };
 export type ProjectFile = { id: string; name: string; size: number; mime: string; path: string; uploaded_by: string | null; created_at: string };
@@ -28,7 +28,7 @@ export type Money = { revenue: number; costs: number; profit: number };
 
 const TABS = ["overview", "money", "tasks", "leads", "links", "files", "updates", "customers", "invites"] as const;
 type Tab = (typeof TABS)[number];
-export const STATUS_STYLE = { planning: "bg-surface-2 text-muted", live: "bg-ok/20 text-ok-text", closed: "bg-line text-muted" } as const;
+export const STATUS_STYLE = { planning: "bg-surface-2 text-muted", live: "bg-ok/20 text-ok-text", postponed: "bg-warn/20 text-warn-text", closed: "bg-line text-muted" } as const;
 
 /** A project's page: header with goal and people, then Overview · Money · Tasks · Links · Files · Updates. */
 export function ProjectPage({ project, memberIds, people, meId, isLeader, canInvite, money, weeks, links, updates, files, leads, places, invites, customers, tab, today }: {
@@ -86,7 +86,7 @@ export function ProjectPage({ project, memberIds, people, meId, isLeader, canInv
                 </span>
               )}
               {project.event_on && <span className="flex items-center gap-1 rounded-full bg-brand/15 px-2 py-0.5 font-semibold text-ink"><PartyPopper size={13} /> {t("eventOn", { date: shortDate(project.event_on, locale) })}</span>}
-              {left !== null && project.status !== "closed" && (
+              {left !== null && project.status !== "closed" && project.status !== "postponed" && (
                 <span className={left < 0 ? "text-bad-text" : ""}>{left < 0 ? t("overdue", { n: -left }) : t("daysLeft", { n: left })}</span>
               )}
             </p>

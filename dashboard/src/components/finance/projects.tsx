@@ -240,7 +240,7 @@ function ProjectForm({ onClose, project }: { onClose: () => void; project?: Proj
         <label className="block"><span className="mb-1 block text-sm font-medium">{t("description")}</span><textarea rows={2} value={v.description} onChange={(e) => set("description", e.target.value)} className="input" /></label>
         <div className="grid grid-cols-2 gap-3">
           <label className="block"><span className="mb-1 block text-sm font-medium">{t("statusLabel")}</span>
-            <select value={v.status} onChange={(e) => set("status", e.target.value)} className="input">{["planning", "live", "closed"].map((s) => <option key={s} value={s}>{t(`status.${s}`)}</option>)}</select></label>
+            <select value={v.status} onChange={(e) => set("status", e.target.value)} className="input">{["planning", "live", "postponed", "closed"].map((s) => <option key={s} value={s}>{t(`status.${s}`)}</option>)}</select></label>
           <label className="block"><span className="mb-1 block text-sm font-medium">{t("budget")} (€)</span><input type="number" min="0" step="0.01" inputMode="decimal" value={v.budget} onChange={(e) => set("budget", e.target.value)} className="input" /></label>
           <label className="block"><span className="mb-1 block text-sm font-medium">{t("expectedRevenue")} (€)</span><input type="number" min="0" step="0.01" inputMode="decimal" value={v.goal} onChange={(e) => set("goal", e.target.value)} className="input" /></label>
           <label className="block"><span className="mb-1 block text-sm font-medium">{t("expectedProfit")} (€)</span><input type="number" step="0.01" inputMode="decimal" value={v.expected_profit} onChange={(e) => set("expected_profit", e.target.value)} className="input" /></label>

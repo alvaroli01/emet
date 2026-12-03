@@ -1421,6 +1421,7 @@
       "status": {
         "planning": "Suunnittelussa",
         "live": "Käynnissä",
+        "postponed": "Siirretty",
         "closed": "Suljettu"
       },
       "bestRoi": "Paras ROI",
@@ -2977,6 +2978,7 @@
     "status": {
       "planning": "Suunnittelussa",
       "live": "Käynnissä",
+      "postponed": "Siirretty",
       "closed": "Suljettu"
     },
     "tabs": {

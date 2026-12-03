@@ -1421,6 +1421,7 @@
       "status": {
         "planning": "In Planung",
         "live": "Läuft",
+        "postponed": "Verschoben",
         "closed": "Abgeschlossen"
       },
       "bestRoi": "Bester ROI",
@@ -2977,6 +2978,7 @@
     "status": {
       "planning": "In Planung",
       "live": "Läuft",
+      "postponed": "Verschoben",
       "closed": "Abgeschlossen"
     },
     "tabs": {

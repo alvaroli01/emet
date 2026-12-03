@@ -1421,6 +1421,7 @@
       "status": {
         "planning": "Em planejamento",
         "live": "Em andamento",
+        "postponed": "Adiado",
         "closed": "Encerrado"
       },
       "bestRoi": "Melhor ROI",
@@ -2977,6 +2978,7 @@
     "status": {
       "planning": "Planejando",
       "live": "Em andamento",
+      "postponed": "Adiado",
       "closed": "Encerrado"
     },
     "tabs": {
