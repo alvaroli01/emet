@@ -38,7 +38,7 @@ ${idea.pitch || "(no description)"}
 RESEARCH NOTES (from the web):
 ${idea.research?.notes?.slice(0, 4500) || "(none)"}
 ${a?.as_written ? `\nTHE IDEA AS WRITTEN: customer = ${a.as_written.customer || "?"}; offer = ${a.as_written.offer || "?"}; why they'd buy = ${a.as_written.why_they_buy || "?"}${a.as_written.makes_sense ? "" : ` — DOES NOT MAKE SENSE AS WRITTEN: ${a.as_written.problem}`}` : ""}
-${a ? `Numbers estimated: price ${a.numbers.price || "?"}, unit cost ${a.numbers.unit_cost || "?"}, margin ${a.numbers.margin || "?"}. To reach €30K: ${a.numbers.units_for_goal || "?"}` : ""}
+${a ? `Numbers estimated: price ${a.numbers.price || "?"}, unit cost ${a.numbers.unit_cost || "?"}, margin ${a.numbers.margin || "?"}. To reach €28K: ${a.numbers.units_for_goal || "?"}` : ""}
 
 RULE FOR EVERYONE: judge the idea exactly as written — same customer, same product. Do not quietly swap it for a better idea; if you see a better version, name it as a pivot.`;
 }

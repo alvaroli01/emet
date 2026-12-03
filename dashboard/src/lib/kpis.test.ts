@@ -34,5 +34,5 @@ test("status: higher is better, except design turnaround", () => {
   assert.equal(kpiStatus("Profit margin", 30, 50), "critical");
   assert.equal(kpiStatus("Design turnaround", 30, 48), "good");
   assert.equal(kpiStatus("Design turnaround", 70, 48), "critical");
-  assert.equal(kpiStatus("Revenue", null, 30000), null);
+  assert.equal(kpiStatus("Revenue", null, 28000), null);
 });

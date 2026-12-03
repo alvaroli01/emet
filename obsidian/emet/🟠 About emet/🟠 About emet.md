@@ -10,7 +10,8 @@ updated: 2026-11-10
 
 ## Who we are
 - [[What emet is]]: a 15-person non-profit team at LEINN Internacional
-- [[Goal & Money]]: **€30K revenue / €15K profit by June 2027**
+- 🎯 Current focus: senior pet subscriptions + marketing agency (see [[Active projects (3 Dec 2026)]]). The old €1K-by-19-Dec Beem plan is now in Past projects: [[Objective - 1K a month by 19 Dec]]
+- [[Goal & Money]]: **€28K revenue / €15K profit by June 2027**
 - [[Ground rules]] · [[Weekly rhythm]] · [[LEINN calendar]] · [[Discord]] (official team chat)
 
 ## The people

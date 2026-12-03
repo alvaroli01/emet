@@ -1,14 +1,14 @@
 /**
  * Idea lab scoring. The AI rates 7 criteria from 1–10 with reasons; the app — not the AI — turns them into one
  * score out of 100 and a verdict, so every idea is judged by the same weights and ideas can be compared fairly.
- * Weights reflect emet's situation: €30K revenue / €15K profit by June 2027, ≥50% margin, €0 to start, 15 students.
+ * Weights reflect emet's situation: €28K revenue / €15K profit by June 2027, ≥50% margin, €0 to start, 15 students.
  */
 export const CRITERIA = [
   { key: "demand", weight: 20 },        // do enough people want it, near us, now?
   { key: "margin", weight: 20 },        // can it keep ≥50% margin?
   { key: "startup_cost", weight: 15 },  // can it start with ~€0?
   { key: "time_to_cash", weight: 15 },  // first sale within weeks, not months?
-  { key: "scale_to_goal", weight: 15 }, // can it realistically reach €30K by June 2027?
+  { key: "scale_to_goal", weight: 15 }, // can it realistically reach €28K by June 2027?
   { key: "team_fit", weight: 10 },      // can 15 students run it next to classes?
   { key: "low_risk", weight: 5 },       // legal, reputational, operational risk (10 = very safe)
 ] as const;
@@ -31,7 +31,7 @@ export type Analysis = {
   as_written?: { customer: string; offer: string; why_they_buy: string; makes_sense: boolean; problem: string };
 };
 
-/** A fatal flaw can't be averaged away: no customers, no margin or no way to €30K caps the idea at "not recommended". */
+/** A fatal flaw can't be averaged away: no customers, no margin or no way to €28K caps the idea at "not recommended". */
 export const FATAL: CriterionKey[] = ["demand", "margin", "scale_to_goal"];
 export const FATAL_CAP = 44;
 

@@ -25,7 +25,7 @@ export function PageHero({ section, title, subtitle, lines = [], stats = [], act
   stats?: HeroStat[];
   actions?: HeroAction[];
   visual?: React.ReactNode;
-  /** Short caption above the visual card ("Our climb to €30K") */
+  /** Short caption above the visual card ("Our climb to €28K") */
   visualTitle?: string;
   /** Extra content under the header (e.g. the team's members) */
   aside?: React.ReactNode;

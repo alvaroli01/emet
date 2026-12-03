@@ -74,8 +74,8 @@
       "emailFirst": "Digite seu e-mail primeiro."
     },
     "welcome": "Entrar",
-    "mountainLabel": "Montanha 3D: a subida até € 30.000 de receita até junho de 2027",
-    "summit": "Cume € 30.000"
+    "mountainLabel": "Montanha 3D: a subida até € 28.000 de receita até junho de 2027",
+    "summit": "Cume € 28.000"
   },
   "welcome": {
     "title": "Boas-vindas ao emet HQ",
@@ -616,7 +616,7 @@
       "sharedWithMe": "Compartilhados com você",
       "daysLeft": "Dias até junho de 2027"
     },
-    "sceneLabel": "Montanha em 3D com sua barraca no acampamento base e a subida da equipe rumo a € 30.000",
+    "sceneLabel": "Montanha em 3D com sua barraca no acampamento base e a subida da equipe rumo a € 28.000",
     "summit": "Cume",
     "yourCamp": "Acampamento de {name}",
     "sections": "Seções do acampamento base",
@@ -1212,7 +1212,7 @@
     "summitReached": "Cume alcançado",
     "profit": "Lucro",
     "perWeekNeeded": "necessários por semana a partir de agora",
-    "mountainLabel": "Montanha 3D: a receita já subiu {pct} do caminho até € 30.000",
+    "mountainLabel": "Montanha 3D: a receita já subiu {pct} do caminho até € 28.000",
     "summit": "Cume {amount}",
     "camp": "Acampamento {n} · {amount}",
     "office": {
@@ -1406,7 +1406,7 @@
       "revenue": "Receita",
       "profit": "Lucro líquido",
       "cum": "Total até agora",
-      "pace": "Ritmo até o topo dos 30.000 €"
+      "pace": "Ritmo até o topo dos 28.000 €"
     },
     "min50": "Mínimo de 50%",
     "noChannel": "Não definido",
@@ -2329,7 +2329,7 @@
       "blockers": "{count, plural, one {# bloqueio está segurando uma equipe} other {# bloqueios estão segurando equipes}}",
       "complaints": "{count, plural, one {# problema de cliente em aberto} other {# problemas de clientes em aberto}}",
       "pace": "Daqui pra frente precisamos de {amount} por semana",
-      "subtitle": "Nossa meta: 30.000 € em vendas e 15.000 € de lucro até junho de 2027."
+      "subtitle": "Nossa meta: 28.000 € em vendas e 15.000 € de lucro até junho de 2027."
     },
     "camp": {
       "title": "De volta ao seu acampamento, {name}",
@@ -2396,7 +2396,7 @@
     "needsYou": "Precisa de você",
     "allDoneTitle": "Tudo pronto por aqui.",
     "teamLabel": "Equipe",
-    "climbTitle": "Nossa subida até 30.000 €",
+    "climbTitle": "Nossa subida até 28.000 €",
     "campVisual": "Seu acampamento base",
     "overviewTool": "Visão geral"
   },
@@ -2517,7 +2517,7 @@
     "dueToday": "Vence hoje",
     "late": "Atrasadas",
     "toSummit": "Rumo ao cume",
-    "goalAria": "Nossa subida: {pct}% da meta de 30.000 €",
+    "goalAria": "Nossa subida: {pct}% da meta de 28.000 €",
     "daysLeft": "{count, plural, one {Falta # dia} other {Faltam # dias}} · junho de 2027",
     "photoCredit": "Bilbao à noite — foto: Adrian Villa / Unsplash",
     "channels": {
@@ -2529,7 +2529,7 @@
       "Quanto vendemos esta semana?",
       "Quais tarefas estão atrasadas?",
       "Quem trabalha no dia da barraca?",
-      "Estamos no caminho para os €30K?",
+      "Estamos no caminho para os €28K?",
       "O que decidimos na última reunião?",
       "Qual canal traz mais vendas?",
       "O que devo fazer primeiro hoje?"
@@ -2677,7 +2677,7 @@
     "tasksDone": "Tarefas concluídas",
     "tasksDoneSub": "de todas as tarefas com o seu nome",
     "teamGoal": "Meta do time",
-    "teamGoalSub": "de 30.000 € em vendas",
+    "teamGoalSub": "de 28.000 € em vendas",
     "sceneLabel": "Seu acampamento base na montanha",
     "yourCamp": "Seu acampamento",
     "tapAreas": "Abra uma área pelas abas abaixo",

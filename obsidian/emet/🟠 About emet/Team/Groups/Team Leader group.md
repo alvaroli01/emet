@@ -7,7 +7,7 @@ updated: 2026-10-21
 
 | Role | Responsibility / KPI | Who |
 |---|---|---|
-| Team leader | Hit the €30K / €15K goal, run the weekly leaders' meeting, 85%+ on-time task rate | _TBD_ |
+| Team leader | Hit the €28K / €15K goal, run the weekly leaders' meeting, 85%+ on-time task rate | _TBD_ |
 | Operations monitor | Daily check-ins with each group, flag blockers, school contact and upperclassmen outreach | _TBD_ |
 
 - **Members so far:** Alvaro (placed here in the dashboard on 15 Oct)

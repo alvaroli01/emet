@@ -37,7 +37,7 @@ test("no customers = not recommended, however cheap and easy (selling lemons to 
   assert.ok(s <= 44, `score ${s}`);
 });
 
-test("a margin or a path to €30K of 3 or less also caps the idea", () => {
+test("a margin or a path to €28K of 3 or less also caps the idea", () => {
   assert.ok(scoreOf(withScore({ margin: 3 })) <= 44);
   assert.ok(scoreOf(withScore({ scale_to_goal: 2 })) <= 44);
   assert.ok(scoreOf(withScore({ demand: 4 })) > 44); // 4 is weak, not fatal

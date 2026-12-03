@@ -77,7 +77,7 @@ export async function POST(request: NextRequest) {
     today: new Date(now).toISOString().slice(0, 10),
     asked_by: name.get(me.data as string) ?? null,
     my_schedule: { covers: mySchedule.range, google_calendar: mySchedule.google_calendar, notion: mySchedule.notion, entries: scheduleLines(mySchedule.items) },
-    goal: "€30,000 revenue and €15,000 profit by 2027-06-30, min 50% margin",
+    goal: "€28,000 revenue and €15,000 profit by 2027-06-30, min 50% margin",
     money: { ...all, ...pace(all.revenue, all.profit, now), sales_count: s.length,
       by_week: [...byWeek.entries()].sort().slice(-10).map(([week, v]) => ({ week, ...v })),
       by_channel: Object.entries(s.reduce<Record<string, number>>((a, x) => ({ ...a, [x.channel ?? "unknown"]: (a[x.channel ?? "unknown"] ?? 0) + Number(x.amount) }), {})) },

@@ -56,7 +56,7 @@
     }
   },
   "login": {
-    "tagline": "30.000 € de ingresos · 15.000 € de beneficio · junio de 2027",
+    "tagline": "28.000 € de ingresos · 15.000 € de beneficio · junio de 2027",
     "password": "Contraseña",
     "emailLink": "Enlace por email",
     "email": "Email",
@@ -74,8 +74,8 @@
       "emailFirst": "Escribe primero tu email."
     },
     "welcome": "Inicia sesión",
-    "mountainLabel": "Montaña 3D: la subida hasta 30.000 € de ingresos en junio de 2027",
-    "summit": "Cumbre 30.000 €"
+    "mountainLabel": "Montaña 3D: la subida hasta 28.000 € de ingresos en junio de 2027",
+    "summit": "Cumbre 28.000 €"
   },
   "welcome": {
     "title": "Bienvenido/a a emet HQ",
@@ -124,7 +124,7 @@
     "noTasks": "Aún no se ha terminado ninguna tarea con fecha límite",
     "weeklyChart": "Ingresos y beneficio por semana",
     "cumulativeChart": "Total acumulado desde el 13 oct.",
-    "evenPace": "Ritmo constante hasta 30.000 €",
+    "evenPace": "Ritmo constante hasta 28.000 €",
     "evenPaceShort": "Ritmo constante",
     "weekOf": "Semana del {date}",
     "byWeekOf": "Hasta la semana del {date}",
@@ -616,7 +616,7 @@
       "sharedWithMe": "Compartidos contigo",
       "daysLeft": "Días hasta junio de 2027"
     },
-    "sceneLabel": "Montaña en 3D con tu tienda en el campo base y la ascensión del equipo hacia los 30.000 €",
+    "sceneLabel": "Montaña en 3D con tu tienda en el campo base y la ascensión del equipo hacia los 28.000 €",
     "summit": "Cima",
     "yourCamp": "Campo de {name}",
     "sections": "Secciones del campo base",
@@ -956,7 +956,7 @@
   },
   "lab": {
     "title": "Laboratorio de ideas",
-    "subtitle": "Propón cualquier idea de negocio. La IA la investiga en la web, la puntúa frente a nuestro objetivo (30.000 € de ingresos / 15.000 € de beneficio para junio de 2027, empezando con 0 €) y sugiere versiones más fuertes. Todo el equipo vota y comenta.",
+    "subtitle": "Propón cualquier idea de negocio. La IA la investiga en la web, la puntúa frente a nuestro objetivo (28.000 € de ingresos / 15.000 € de beneficio para junio de 2027, empezando con 0 €) y sugiere versiones más fuertes. Todo el equipo vota y comenta.",
     "titleLabel": "Idea",
     "titlePlaceholder": "Tu idea en pocas palabras",
     "pitchLabel": "Descripción",
@@ -991,7 +991,7 @@
       "margin": "Margen (≥50 %)",
       "startup_cost": "Empezar con 0 €",
       "time_to_cash": "Tiempo hasta la primera venta",
-      "scale_to_goal": "Puede llegar a 30.000 €",
+      "scale_to_goal": "Puede llegar a 28.000 €",
       "team_fit": "Encaja con nuestro equipo",
       "low_risk": "Riesgo bajo"
     },
@@ -1005,7 +1005,7 @@
     "price": "Precio",
     "unitCost": "Coste por unidad",
     "margin": "Margen",
-    "toGoal": "Para llegar a 30.000 €:",
+    "toGoal": "Para llegar a 28.000 €:",
     "test": "Pruébala en 7 días, con 0 €",
     "toTasks": "Añadir como tareas",
     "tasksCreated": "{count, plural, one {# tarea añadida} other {# tareas añadidas}} al Tablero general, con vencimiento en 7 días",
@@ -1204,7 +1204,7 @@
     "agenda": "Agenda de hoy",
     "open": "Abrir",
     "noAgenda": "Nada planeado para hoy.",
-    "goal": "Objetivo del equipo: 30.000 € de ingresos",
+    "goal": "Objetivo del equipo: 28.000 € de ingresos",
     "daysLeft": "{count, plural, one {Queda # día} other {Quedan # días}}",
     "needed": "Necesario desde ahora: {amount} por semana",
     "of": "de {goal}",
@@ -1212,7 +1212,7 @@
     "summitReached": "Cumbre alcanzada",
     "profit": "Beneficio",
     "perWeekNeeded": "necesarios por semana desde ahora",
-    "mountainLabel": "Montaña 3D: los ingresos han subido {pct} del camino hasta 30.000 €",
+    "mountainLabel": "Montaña 3D: los ingresos han subido {pct} del camino hasta 28.000 €",
     "summit": "Cumbre {amount}",
     "camp": "Campo {n} · {amount}",
     "office": {
@@ -1406,7 +1406,7 @@
       "revenue": "Ingresos",
       "profit": "Beneficio neto",
       "cum": "Total hasta ahora",
-      "pace": "Ritmo hacia la cumbre de 30.000 €"
+      "pace": "Ritmo hacia la cumbre de 28.000 €"
     },
     "min50": "Mínimo del 50 %",
     "noChannel": "Sin asignar",
@@ -2329,7 +2329,7 @@
       "blockers": "{count, plural, one {# bloqueo frena a un equipo} other {# bloqueos frenan a los equipos}}",
       "complaints": "{count, plural, one {# problema de cliente abierto} other {# problemas de clientes abiertos}}",
       "pace": "Necesitamos {amount} a la semana desde ahora",
-      "subtitle": "Nuestra meta: 30.000 € en ventas y 15.000 € de beneficio en junio de 2027."
+      "subtitle": "Nuestra meta: 28.000 € en ventas y 15.000 € de beneficio en junio de 2027."
     },
     "camp": {
       "title": "De vuelta en tu campamento, {name}",
@@ -2396,7 +2396,7 @@
     "needsYou": "Te necesita",
     "allDoneTitle": "Todo listo aquí.",
     "teamLabel": "Equipo",
-    "climbTitle": "Nuestra subida a los 30.000 €",
+    "climbTitle": "Nuestra subida a los 28.000 €",
     "campVisual": "Tu campamento base",
     "overviewTool": "Resumen"
   },
@@ -2517,7 +2517,7 @@
     "dueToday": "Vence hoy",
     "late": "Con retraso",
     "toSummit": "Hacia la cima",
-    "goalAria": "Nuestra subida: {pct} % de la meta de 30.000 €",
+    "goalAria": "Nuestra subida: {pct} % de la meta de 28.000 €",
     "daysLeft": "{count, plural, one {Queda # día} other {Quedan # días}} · junio de 2027",
     "photoCredit": "Bilbao de noche — foto: Adrian Villa / Unsplash",
     "channels": {
@@ -2529,7 +2529,7 @@
       "¿Cuánto vendimos esta semana?",
       "¿Qué tareas están atrasadas?",
       "¿Quién trabaja el día del puesto?",
-      "¿Vamos bien para los €30K?",
+      "¿Vamos bien para los €28K?",
       "¿Qué decidimos en la última reunión?",
       "¿Qué canal trae más ventas?",
       "¿Qué debería hacer primero hoy?"
@@ -2677,7 +2677,7 @@
     "tasksDone": "Tareas hechas",
     "tasksDoneSub": "de todas las tareas con tu nombre",
     "teamGoal": "Meta del equipo",
-    "teamGoalSub": "de 30.000 € en ventas",
+    "teamGoalSub": "de 28.000 € en ventas",
     "sceneLabel": "Tu campamento base en la montaña",
     "yourCamp": "Tu campamento",
     "tapAreas": "Abre una zona desde las pestañas de abajo",
@@ -2825,7 +2825,7 @@
     "timeLeft": "Tiempo restante",
     "days": "{count, plural, one {# día} other {# días}}",
     "until": "hasta el {date}",
-    "climb": "Nuestra escalada a 30 000 €",
+    "climb": "Nuestra escalada a 28 000 €",
     "forecast": "Dónde acabaremos en junio",
     "forecastSub": "Si seguimos vendiendo como las últimas 4 semanas",
     "forecastPct": "{pct}% del objetivo",

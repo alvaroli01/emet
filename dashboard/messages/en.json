@@ -56,7 +56,7 @@
     }
   },
   "login": {
-    "tagline": "€30K revenue · €15K profit · June 2027",
+    "tagline": "€28K revenue · €15K profit · June 2027",
     "password": "Password",
     "emailLink": "Email link",
     "email": "Email",
@@ -74,8 +74,8 @@
       "emailFirst": "Type your email first."
     },
     "welcome": "Log in",
-    "mountainLabel": "3D mountain: the climb to €30,000 revenue by June 2027",
-    "summit": "Summit €30,000"
+    "mountainLabel": "3D mountain: the climb to €28,000 revenue by June 2027",
+    "summit": "Summit €28,000"
   },
   "welcome": {
     "title": "Welcome to emet HQ",
@@ -124,7 +124,7 @@
     "noTasks": "No tasks with due dates finished yet",
     "weeklyChart": "Revenue & profit per week",
     "cumulativeChart": "Running total since 13 Oct",
-    "evenPace": "Even pace to €30K",
+    "evenPace": "Even pace to €28K",
     "evenPaceShort": "Even pace",
     "weekOf": "Week of {date}",
     "byWeekOf": "By week of {date}",
@@ -616,7 +616,7 @@
       "sharedWithMe": "Shared with you",
       "daysLeft": "Days to June 2027"
     },
-    "sceneLabel": "3D mountain with your tent at base camp and the team’s climb toward €30,000",
+    "sceneLabel": "3D mountain with your tent at base camp and the team’s climb toward €28,000",
     "summit": "Summit",
     "yourCamp": "{name}’s camp",
     "sections": "Base camp sections",
@@ -956,7 +956,7 @@
   },
   "lab": {
     "title": "Idea lab",
-    "subtitle": "Pitch any business idea. AI researches it on the web, scores it against our goal (€30K revenue / €15K profit by June 2027, €0 to start) and suggests stronger versions. The whole team votes and discusses.",
+    "subtitle": "Pitch any business idea. AI researches it on the web, scores it against our goal (€28K revenue / €15K profit by June 2027, €0 to start) and suggests stronger versions. The whole team votes and discusses.",
     "titleLabel": "Idea",
     "titlePlaceholder": "Your idea in a few words",
     "pitchLabel": "Description",
@@ -991,7 +991,7 @@
       "margin": "Margin (≥50%)",
       "startup_cost": "Start with €0",
       "time_to_cash": "Time to first sale",
-      "scale_to_goal": "Can reach €30K",
+      "scale_to_goal": "Can reach €28K",
       "team_fit": "Fits our team",
       "low_risk": "Low risk"
     },
@@ -1005,7 +1005,7 @@
     "price": "Price",
     "unitCost": "Cost each",
     "margin": "Margin",
-    "toGoal": "To reach €30K:",
+    "toGoal": "To reach €28K:",
     "test": "Test it in 7 days, for €0",
     "toTasks": "Add as tasks",
     "tasksCreated": "{count, plural, one {# task added} other {# tasks added}} to the General board, due in 7 days",
@@ -1204,7 +1204,7 @@
     "agenda": "Today’s agenda",
     "open": "Open",
     "noAgenda": "Nothing planned today.",
-    "goal": "Team goal: €30K revenue",
+    "goal": "Team goal: €28K revenue",
     "daysLeft": "{count, plural, one {# day left} other {# days left}}",
     "needed": "Needed from now: {amount} per week",
     "of": "of {goal}",
@@ -1212,7 +1212,7 @@
     "summitReached": "Summit reached",
     "profit": "Profit",
     "perWeekNeeded": "needed per week from now",
-    "mountainLabel": "3D mountain: revenue has climbed {pct} of the way to €30,000",
+    "mountainLabel": "3D mountain: revenue has climbed {pct} of the way to €28,000",
     "summit": "Summit {amount}",
     "camp": "Camp {n} · {amount}",
     "office": {
@@ -1406,7 +1406,7 @@
       "revenue": "Revenue",
       "profit": "Net profit",
       "cum": "Total so far",
-      "pace": "Pace to €30K summit"
+      "pace": "Pace to €28K summit"
     },
     "min50": "50% minimum",
     "noChannel": "Not set",
@@ -2329,7 +2329,7 @@
       "blockers": "{count, plural, one {# blocker is holding a team back} other {# blockers are holding teams back}}",
       "complaints": "{count, plural, one {# customer problem is open} other {# customer problems are open}}",
       "pace": "We need {amount} a week from now on",
-      "subtitle": "Our goal: €30,000 in sales and €15,000 profit by June 2027."
+      "subtitle": "Our goal: €28,000 in sales and €15,000 profit by June 2027."
     },
     "camp": {
       "title": "Your own space, {name}",
@@ -2396,7 +2396,7 @@
     "needsYou": "Needs you",
     "allDoneTitle": "All done here.",
     "teamLabel": "Team",
-    "climbTitle": "Our climb to €30,000",
+    "climbTitle": "Our climb to €28,000",
     "campVisual": "Your base camp",
     "overviewTool": "Overview"
   },
@@ -2517,7 +2517,7 @@
     "dueToday": "Due today",
     "late": "Late",
     "toSummit": "To the summit",
-    "goalAria": "Our climb: {pct}% of the €30,000 goal",
+    "goalAria": "Our climb: {pct}% of the €28,000 goal",
     "daysLeft": "{count, plural, one {# day left} other {# days left}} · June 2027",
     "photoCredit": "Bilbao at night — photo: Adrian Villa / Unsplash",
     "channels": {
@@ -2529,7 +2529,7 @@
       "How much did we sell this week?",
       "Which tasks are overdue?",
       "Who is working on the stall day?",
-      "Are we on track for €30K?",
+      "Are we on track for €28K?",
       "What did we decide last meeting?",
       "Which channel brings the most sales?",
       "What should I do first today?"
@@ -2677,7 +2677,7 @@
     "tasksDone": "Tasks done",
     "tasksDoneSub": "of every task with your name",
     "teamGoal": "Team goal",
-    "teamGoalSub": "of €30,000 in sales",
+    "teamGoalSub": "of €28,000 in sales",
     "sceneLabel": "Your base camp on the mountain",
     "yourCamp": "Your camp",
     "tapAreas": "Open an area from the tabs below",
@@ -2825,7 +2825,7 @@
     "timeLeft": "Time left",
     "days": "{count, plural, one {# day} other {# days}}",
     "until": "until {date}",
-    "climb": "Our climb to €30K",
+    "climb": "Our climb to €28K",
     "forecast": "Where we land in June",
     "forecastSub": "If we keep selling like the last 4 weeks",
     "forecastPct": "{pct}% of the goal",

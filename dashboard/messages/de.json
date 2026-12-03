@@ -56,7 +56,7 @@
     }
   },
   "login": {
-    "tagline": "30.000 € Umsatz · 15.000 € Gewinn · Juni 2027",
+    "tagline": "28.000 € Umsatz · 15.000 € Gewinn · Juni 2027",
     "password": "Passwort",
     "emailLink": "Link per E-Mail",
     "email": "E-Mail",
@@ -74,8 +74,8 @@
       "emailFirst": "Gib zuerst deine E-Mail ein."
     },
     "welcome": "Anmelden",
-    "mountainLabel": "3D-Berg: der Aufstieg zu 30.000 € Umsatz bis Juni 2027",
-    "summit": "Gipfel 30.000 €"
+    "mountainLabel": "3D-Berg: der Aufstieg zu 28.000 € Umsatz bis Juni 2027",
+    "summit": "Gipfel 28.000 €"
   },
   "welcome": {
     "title": "Willkommen bei emet HQ",
@@ -124,7 +124,7 @@
     "noTasks": "Noch keine Aufgaben mit Fälligkeit erledigt",
     "weeklyChart": "Umsatz & Gewinn pro Woche",
     "cumulativeChart": "Summe seit 13. Okt.",
-    "evenPace": "Gleichmäßiges Tempo bis 30.000 €",
+    "evenPace": "Gleichmäßiges Tempo bis 28.000 €",
     "evenPaceShort": "Gleichmäßiges Tempo",
     "weekOf": "Woche ab {date}",
     "byWeekOf": "Bis Woche ab {date}",
@@ -616,7 +616,7 @@
       "sharedWithMe": "Mit dir geteilt",
       "daysLeft": "Tage bis Juni 2027"
     },
-    "sceneLabel": "3D-Berg mit deinem Zelt im Basislager und dem Aufstieg des Teams zu 30.000 €",
+    "sceneLabel": "3D-Berg mit deinem Zelt im Basislager und dem Aufstieg des Teams zu 28.000 €",
     "summit": "Gipfel",
     "yourCamp": "{name}s Lager",
     "sections": "Bereiche des Basislagers",
@@ -956,7 +956,7 @@
   },
   "lab": {
     "title": "Ideenlabor",
-    "subtitle": "Stelle jede Geschäftsidee vor. Die KI recherchiert sie im Web, bewertet sie an unserem Ziel (30.000 € Umsatz / 15.000 € Gewinn bis Juni 2027, Start mit 0 €) und schlägt stärkere Varianten vor. Das ganze Team stimmt ab und diskutiert mit.",
+    "subtitle": "Stelle jede Geschäftsidee vor. Die KI recherchiert sie im Web, bewertet sie an unserem Ziel (28.000 € Umsatz / 15.000 € Gewinn bis Juni 2027, Start mit 0 €) und schlägt stärkere Varianten vor. Das ganze Team stimmt ab und diskutiert mit.",
     "titleLabel": "Idee",
     "titlePlaceholder": "Deine Idee in wenigen Worten",
     "pitchLabel": "Beschreibung",
@@ -991,7 +991,7 @@
       "margin": "Marge (≥ 50 %)",
       "startup_cost": "Start mit 0 €",
       "time_to_cash": "Zeit bis zum ersten Verkauf",
-      "scale_to_goal": "Kann 30.000 € erreichen",
+      "scale_to_goal": "Kann 28.000 € erreichen",
       "team_fit": "Passt zu unserem Team",
       "low_risk": "Geringes Risiko"
     },
@@ -1005,7 +1005,7 @@
     "price": "Preis",
     "unitCost": "Kosten pro Stück",
     "margin": "Marge",
-    "toGoal": "Um 30.000 € zu erreichen:",
+    "toGoal": "Um 28.000 € zu erreichen:",
     "test": "Teste es in 7 Tagen, für 0 €",
     "toTasks": "Als Aufgaben hinzufügen",
     "tasksCreated": "{count, plural, one {# Aufgabe} other {# Aufgaben}} zum Gesamtboard hinzugefügt, fällig in 7 Tagen",
@@ -1204,7 +1204,7 @@
     "agenda": "Tagesplan",
     "open": "Öffnen",
     "noAgenda": "Heute ist nichts geplant.",
-    "goal": "Teamziel: 30.000 € Umsatz",
+    "goal": "Teamziel: 28.000 € Umsatz",
     "daysLeft": "{count, plural, one {noch # Tag} other {noch # Tage}}",
     "needed": "Ab jetzt nötig: {amount} pro Woche",
     "of": "von {goal}",
@@ -1212,7 +1212,7 @@
     "summitReached": "Gipfel erreicht",
     "profit": "Gewinn",
     "perWeekNeeded": "pro Woche ab jetzt nötig",
-    "mountainLabel": "3D-Berg: Der Umsatz hat {pct} des Wegs zu 30.000 € geschafft",
+    "mountainLabel": "3D-Berg: Der Umsatz hat {pct} des Wegs zu 28.000 € geschafft",
     "summit": "Gipfel {amount}",
     "camp": "Lager {n} · {amount}",
     "office": {
@@ -1406,7 +1406,7 @@
       "revenue": "Umsatz",
       "profit": "Nettogewinn",
       "cum": "Bisher gesamt",
-      "pace": "Tempo zum 30.000-€-Gipfel"
+      "pace": "Tempo zum 28.000-€-Gipfel"
     },
     "min50": "50 % Minimum",
     "noChannel": "Nicht festgelegt",
@@ -2329,7 +2329,7 @@
       "blockers": "{count, plural, one {# Blocker bremst ein Team} other {# Blocker bremsen Teams}}",
       "complaints": "{count, plural, one {# Kundenproblem ist offen} other {# Kundenprobleme sind offen}}",
       "pace": "Ab jetzt brauchen wir {amount} pro Woche",
-      "subtitle": "Unser Ziel: 30.000 € Umsatz und 15.000 € Gewinn bis Juni 2027."
+      "subtitle": "Unser Ziel: 28.000 € Umsatz und 15.000 € Gewinn bis Juni 2027."
     },
     "camp": {
       "title": "Willkommen zurück in deinem Camp, {name}",
@@ -2396,7 +2396,7 @@
     "needsYou": "Braucht dich",
     "allDoneTitle": "Hier ist alles erledigt.",
     "teamLabel": "Team",
-    "climbTitle": "Unser Aufstieg zu 30.000 €",
+    "climbTitle": "Unser Aufstieg zu 28.000 €",
     "campVisual": "Dein Basislager",
     "overviewTool": "Überblick"
   },
@@ -2517,7 +2517,7 @@
     "dueToday": "Heute fällig",
     "late": "Überfällig",
     "toSummit": "Zum Gipfel",
-    "goalAria": "Unser Aufstieg: {pct} % des 30.000-€-Ziels",
+    "goalAria": "Unser Aufstieg: {pct} % des 28.000-€-Ziels",
     "daysLeft": "{count, plural, one {Noch # Tag} other {Noch # Tage}} · Juni 2027",
     "photoCredit": "Bilbao bei Nacht — Foto: Adrian Villa / Unsplash",
     "channels": {
@@ -2529,7 +2529,7 @@
       "Wie viel haben wir diese Woche verkauft?",
       "Welche Aufgaben sind überfällig?",
       "Wer arbeitet am Standtag?",
-      "Sind wir auf Kurs für €30K?",
+      "Sind wir auf Kurs für €28K?",
       "Was haben wir im letzten Meeting beschlossen?",
       "Welcher Kanal bringt die meisten Verkäufe?",
       "Was sollte ich heute zuerst tun?"
@@ -2677,7 +2677,7 @@
     "tasksDone": "Erledigte Aufgaben",
     "tasksDoneSub": "aller Aufgaben mit deinem Namen",
     "teamGoal": "Teamziel",
-    "teamGoalSub": "von 30.000 € Umsatz",
+    "teamGoalSub": "von 28.000 € Umsatz",
     "sceneLabel": "Dein Basislager am Berg",
     "yourCamp": "Dein Camp",
     "tapAreas": "Öffne einen Bereich über die Tabs unten",
@@ -2825,7 +2825,7 @@
     "timeLeft": "Verbleibende Zeit",
     "days": "{count, plural, one {# Tag} other {# Tage}}",
     "until": "bis {date}",
-    "climb": "Unser Weg zu 30.000 €",
+    "climb": "Unser Weg zu 28.000 €",
     "forecast": "Wo wir im Juni landen",
     "forecastSub": "Wenn wir so weiterverkaufen wie in den letzten 4 Wochen",
     "forecastPct": "{pct}% des Ziels",

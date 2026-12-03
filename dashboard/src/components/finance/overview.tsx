@@ -67,7 +67,7 @@ export function FinanceOverview({ sales, expenses, projects, members, customersW
   const methods = byMethod(s, e).filter((m) => m.in || m.out);
   const channels = sumBy(s, (x) => x.channel?.trim() || t("noChannel"), (x) => Number(x.amount)).filter((x) => x.value > 0);
 
-  // Weekly revenue & profit + running total vs the even pace to €30K (the Summit)
+  // Weekly revenue & profit + running total vs the even pace to €28K (the Summit)
   const series = useMemo(() => {
     const weeks: string[] = [];
     for (let w = Date.parse(weekStart(Date.parse(START + "T12:00:00Z")) + "T12:00:00Z"); w <= Date.parse(today + "T12:00:00Z"); w += 7 * 864e5) weeks.push(iso(new Date(w)));

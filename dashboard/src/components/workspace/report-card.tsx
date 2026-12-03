@@ -24,7 +24,7 @@ export function ReportCard({ report: r }: { report: WeeklyReport }) {
   const text = [
     `📊 ${t("title", { date: shortDate(r.week, locale) })}`,
     ...rows.map(([k, v]) => `• ${k}: ${v}`),
-    `• ${t("sinceStart")}: ${eur(r.total_revenue, locale)} / ${eur(30000, locale)} · ${t("profit").toLowerCase()} ${eur(r.total_profit, locale)} / ${eur(15000, locale)}`,
+    `• ${t("sinceStart")}: ${eur(r.total_revenue, locale)} / ${eur(28000, locale)} · ${t("profit").toLowerCase()} ${eur(r.total_profit, locale)} / ${eur(15000, locale)}`,
     `• ${t("needed", { amount: eur(r.revenue_per_week_needed, locale), days: r.days_left })}`,
     ...(r.top_idea ? [`💡 ${t("topIdea", { title: r.top_idea.title, score: r.top_idea.score })}`] : []),
   ].join("\n");

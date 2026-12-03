@@ -39,6 +39,6 @@ Validation format: in the last 10 min, split concrete tasks, set a responsible t
 - Done: cohort start 14 Sep · Bootcamp 17–25 Sep · Mission 0 7 Oct · Beach & Back 8–9 Oct · Office Challenge 16 Oct
 - Team Contract: course done by 16 Dec 2026 → [[Ground rules]]
 - Holidays: 8 Dec 2026; Easter 20–28 Mar 2027 (no Christmas break entered yet)
-- 🏁 June 2027: €30K / €15K goal → [[Goal & Money]]
+- 🏁 June 2027: €28K / €15K goal → [[Goal & Money]]
 
 Back to [[🏔️ emet Dashboard]]

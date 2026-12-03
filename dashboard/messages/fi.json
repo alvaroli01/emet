@@ -56,7 +56,7 @@
     }
   },
   "login": {
-    "tagline": "30 000 € liikevaihto · 15 000 € voitto · kesäkuu 2027",
+    "tagline": "28 000 € liikevaihto · 15 000 € voitto · kesäkuu 2027",
     "password": "Salasana",
     "emailLink": "Linkki sähköpostiin",
     "email": "Sähköposti",
@@ -74,8 +74,8 @@
       "emailFirst": "Kirjoita ensin sähköpostisi."
     },
     "welcome": "Kirjaudu sisään",
-    "mountainLabel": "3D-vuori: nousu 30 000 euron liikevaihtoon kesäkuuhun 2027 mennessä",
-    "summit": "Huippu 30 000 €"
+    "mountainLabel": "3D-vuori: nousu 28 000 euron liikevaihtoon kesäkuuhun 2027 mennessä",
+    "summit": "Huippu 28 000 €"
   },
   "welcome": {
     "title": "Tervetuloa emet HQ:hon",
@@ -124,7 +124,7 @@
     "noTasks": "Yhtään määräpäivällistä tehtävää ei ole vielä valmis",
     "weeklyChart": "Liikevaihto ja voitto viikoittain",
     "cumulativeChart": "Kertymä 13.10. alkaen",
-    "evenPace": "Tasainen tahti 30 000 €:oon",
+    "evenPace": "Tasainen tahti 28 000 €:oon",
     "evenPaceShort": "Tasainen tahti",
     "weekOf": "Viikko {date}",
     "byWeekOf": "Viikkoon {date} mennessä",
@@ -616,7 +616,7 @@
       "sharedWithMe": "Jaettu sinulle",
       "daysLeft": "Päiviä kesäkuuhun 2027"
     },
-    "sceneLabel": "3D-vuori, jossa telttasi perusleirissä ja tiimin nousu kohti 30 000 €:a",
+    "sceneLabel": "3D-vuori, jossa telttasi perusleirissä ja tiimin nousu kohti 28 000 €:a",
     "summit": "Huippu",
     "yourCamp": "Käyttäjän {name} leiri",
     "sections": "Perusleirin osiot",
@@ -956,7 +956,7 @@
   },
   "lab": {
     "title": "Ideapaja",
-    "subtitle": "Esittele mikä tahansa liikeidea. Tekoäly tutkii sen verkosta, pisteyttää sen tavoitettamme vasten (30 000 € liikevaihtoa / 15 000 € voittoa kesäkuuhun 2027 mennessä, aloitus 0 €:lla) ja ehdottaa vahvempia versioita. Koko tiimi äänestää ja keskustelee.",
+    "subtitle": "Esittele mikä tahansa liikeidea. Tekoäly tutkii sen verkosta, pisteyttää sen tavoitettamme vasten (28 000 € liikevaihtoa / 15 000 € voittoa kesäkuuhun 2027 mennessä, aloitus 0 €:lla) ja ehdottaa vahvempia versioita. Koko tiimi äänestää ja keskustelee.",
     "titleLabel": "Idea",
     "titlePlaceholder": "Ideasi muutamalla sanalla",
     "pitchLabel": "Kuvaus",
@@ -991,7 +991,7 @@
       "margin": "Kate (≥ 50 %)",
       "startup_cost": "Aloitus 0 €:lla",
       "time_to_cash": "Aika ensimmäiseen myyntiin",
-      "scale_to_goal": "Yltää 30 000 €:oon",
+      "scale_to_goal": "Yltää 28 000 €:oon",
       "team_fit": "Sopii tiimillemme",
       "low_risk": "Pieni riski"
     },
@@ -1005,7 +1005,7 @@
     "price": "Hinta",
     "unitCost": "Kustannus per kappale",
     "margin": "Kate",
-    "toGoal": "30 000 €:n saavuttamiseksi:",
+    "toGoal": "28 000 €:n saavuttamiseksi:",
     "test": "Testaa se 7 päivässä, 0 €:lla",
     "toTasks": "Lisää tehtäviksi",
     "tasksCreated": "{count, plural, one {# tehtävä lisätty} other {# tehtävää lisätty}} Yhteiselle taululle, määräaika 7 päivän päästä",
@@ -1204,7 +1204,7 @@
     "agenda": "Tämän päivän agenda",
     "open": "Avaa",
     "noAgenda": "Tänään ei ole mitään suunniteltuna.",
-    "goal": "Tiimin tavoite: 30 000 € liikevaihto",
+    "goal": "Tiimin tavoite: 28 000 € liikevaihto",
     "daysLeft": "{count, plural, one {# päivä jäljellä} other {# päivää jäljellä}}",
     "needed": "Tästä eteenpäin tarvitaan: {amount} viikossa",
     "of": "/ {goal}",
@@ -1212,7 +1212,7 @@
     "summitReached": "Huippu saavutettu",
     "profit": "Voitto",
     "perWeekNeeded": "tarvitaan viikossa tästä eteenpäin",
-    "mountainLabel": "3D-vuori: liikevaihto on noussut {pct} matkasta kohti 30 000 €:a",
+    "mountainLabel": "3D-vuori: liikevaihto on noussut {pct} matkasta kohti 28 000 €:a",
     "summit": "Huippu {amount}",
     "camp": "Leiri {n} · {amount}",
     "office": {
@@ -1406,7 +1406,7 @@
       "revenue": "Liikevaihto",
       "profit": "Nettovoitto",
       "cum": "Yhteensä tähän asti",
-      "pace": "Vauhti kohti 30 000 € huippua"
+      "pace": "Vauhti kohti 28 000 € huippua"
     },
     "min50": "Vähintään 50 %",
     "noChannel": "Ei asetettu",
@@ -2329,7 +2329,7 @@
       "blockers": "{count, plural, one {# este jarruttaa tiimiä} other {# estettä jarruttaa tiimejä}}",
       "complaints": "{count, plural, one {# asiakasongelma on auki} other {# asiakasongelmaa on auki}}",
       "pace": "Tästä eteenpäin tarvitsemme {amount} viikossa",
-      "subtitle": "Tavoitteemme: 30 000 € myyntiä ja 15 000 € voittoa kesäkuuhun 2027 mennessä."
+      "subtitle": "Tavoitteemme: 28 000 € myyntiä ja 15 000 € voittoa kesäkuuhun 2027 mennessä."
     },
     "camp": {
       "title": "Tervetuloa takaisin leiriisi, {name}",
@@ -2396,7 +2396,7 @@
     "needsYou": "Tarvitsee sinua",
     "allDoneTitle": "Täällä kaikki valmista.",
     "teamLabel": "Tiimi",
-    "climbTitle": "Nousumme 30 000 euroon",
+    "climbTitle": "Nousumme 28 000 euroon",
     "campVisual": "Perusleirisi",
     "overviewTool": "Yleiskuva"
   },
@@ -2517,7 +2517,7 @@
     "dueToday": "Erääntyy tänään",
     "late": "Myöhässä",
     "toSummit": "Huipulle",
-    "goalAria": "Nousumme: {pct} % 30 000 euron tavoitteesta",
+    "goalAria": "Nousumme: {pct} % 28 000 euron tavoitteesta",
     "daysLeft": "{count, plural, one {# päivä jäljellä} other {# päivää jäljellä}} · kesäkuu 2027",
     "photoCredit": "Bilbao yöllä — kuva: Adrian Villa / Unsplash",
     "channels": {
@@ -2529,7 +2529,7 @@
       "Paljonko myimme tällä viikolla?",
       "Mitkä tehtävät ovat myöhässä?",
       "Kuka työskentelee myyntipöydän päivänä?",
-      "Olemmeko matkalla kohti €30K?",
+      "Olemmeko matkalla kohti €28K?",
       "Mitä päätimme edellisessä palaverissa?",
       "Mikä kanava tuo eniten myyntiä?",
       "Mitä minun pitäisi tehdä tänään ensin?"
@@ -2677,7 +2677,7 @@
     "tasksDone": "Tehdyt tehtävät",
     "tasksDoneSub": "kaikista nimelläsi olevista tehtävistä",
     "teamGoal": "Tiimin tavoite",
-    "teamGoalSub": "30 000 euron myynnistä",
+    "teamGoalSub": "28 000 euron myynnistä",
     "sceneLabel": "Perusleirisi vuorella",
     "yourCamp": "Leirisi",
     "tapAreas": "Avaa alue alla olevista välilehdistä",
@@ -2825,7 +2825,7 @@
     "timeLeft": "Aikaa jäljellä",
     "days": "{count, plural, one {# päivä} other {# päivää}}",
     "until": "{date} asti",
-    "climb": "Nousumme 30 000 €:oon",
+    "climb": "Nousumme 28 000 €:oon",
     "forecast": "Missä olemme kesäkuussa",
     "forecastSub": "Jos myymme kuten viimeiset 4 viikkoa",
     "forecastPct": "{pct} % tavoitteesta",

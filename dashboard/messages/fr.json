@@ -56,7 +56,7 @@
     }
   },
   "login": {
-    "tagline": "30 000 € de chiffre d’affaires · 15 000 € de bénéfice · juin 2027",
+    "tagline": "28 000 € de chiffre d’affaires · 15 000 € de bénéfice · juin 2027",
     "password": "Mot de passe",
     "emailLink": "Lien par e-mail",
     "email": "E-mail",
@@ -74,8 +74,8 @@
       "emailFirst": "Saisis d’abord ton e-mail."
     },
     "welcome": "Connexion",
-    "mountainLabel": "Montagne 3D : l’ascension vers 30 000 € de chiffre d’affaires d’ici juin 2027",
-    "summit": "Sommet 30 000 €"
+    "mountainLabel": "Montagne 3D : l’ascension vers 28 000 € de chiffre d’affaires d’ici juin 2027",
+    "summit": "Sommet 28 000 €"
   },
   "welcome": {
     "title": "Bienvenue sur emet HQ",
@@ -124,7 +124,7 @@
     "noTasks": "Aucune tâche avec échéance terminée pour l’instant",
     "weeklyChart": "Chiffre d’affaires et bénéfice par semaine",
     "cumulativeChart": "Cumul depuis le 13 oct.",
-    "evenPace": "Rythme régulier jusqu’à 30 000 €",
+    "evenPace": "Rythme régulier jusqu’à 28 000 €",
     "evenPaceShort": "Rythme régulier",
     "weekOf": "Semaine du {date}",
     "byWeekOf": "Jusqu’à la semaine du {date}",
@@ -616,7 +616,7 @@
       "sharedWithMe": "Partagés avec vous",
       "daysLeft": "Jours avant juin 2027"
     },
-    "sceneLabel": "Montagne en 3D avec votre tente au camp de base et l’ascension de l’équipe vers 30 000 €",
+    "sceneLabel": "Montagne en 3D avec votre tente au camp de base et l’ascension de l’équipe vers 28 000 €",
     "summit": "Sommet",
     "yourCamp": "Camp de {name}",
     "sections": "Sections du camp de base",
@@ -956,7 +956,7 @@
   },
   "lab": {
     "title": "Labo d’idées",
-    "subtitle": "Proposez n’importe quelle idée de business. L’IA l’étudie sur le web, la note par rapport à notre objectif (30 000 € de chiffre d’affaires / 15 000 € de bénéfice d’ici juin 2027, en partant de 0 €) et suggère des versions plus solides. Toute l’équipe vote et en discute.",
+    "subtitle": "Proposez n’importe quelle idée de business. L’IA l’étudie sur le web, la note par rapport à notre objectif (28 000 € de chiffre d’affaires / 15 000 € de bénéfice d’ici juin 2027, en partant de 0 €) et suggère des versions plus solides. Toute l’équipe vote et en discute.",
     "titleLabel": "Idée",
     "titlePlaceholder": "Votre idée en quelques mots",
     "pitchLabel": "Description",
@@ -991,7 +991,7 @@
       "margin": "Marge (≥ 50 %)",
       "startup_cost": "Démarrer à 0 €",
       "time_to_cash": "Délai avant la première vente",
-      "scale_to_goal": "Peut atteindre 30 000 €",
+      "scale_to_goal": "Peut atteindre 28 000 €",
       "team_fit": "Adaptée à notre équipe",
       "low_risk": "Faible risque"
     },
@@ -1005,7 +1005,7 @@
     "price": "Prix",
     "unitCost": "Coût unitaire",
     "margin": "Marge",
-    "toGoal": "Pour atteindre 30 000 € :",
+    "toGoal": "Pour atteindre 28 000 € :",
     "test": "Testez-la en 7 jours, pour 0 €",
     "toTasks": "Ajouter comme tâches",
     "tasksCreated": "{count, plural, one {# tâche ajoutée} other {# tâches ajoutées}} au Tableau général, à rendre dans 7 jours",
@@ -1204,7 +1204,7 @@
     "agenda": "Agenda du jour",
     "open": "Ouvrir",
     "noAgenda": "Rien de prévu aujourd’hui.",
-    "goal": "Objectif de l’équipe : 30 000 € de chiffre d’affaires",
+    "goal": "Objectif de l’équipe : 28 000 € de chiffre d’affaires",
     "daysLeft": "{count, plural, one {# jour restant} other {# jours restants}}",
     "needed": "Nécessaire à partir de maintenant : {amount} par semaine",
     "of": "sur {goal}",
@@ -1212,7 +1212,7 @@
     "summitReached": "Sommet atteint",
     "profit": "Bénéfice",
     "perWeekNeeded": "nécessaires par semaine à partir de maintenant",
-    "mountainLabel": "Montagne 3D : le chiffre d’affaires a gravi {pct} du chemin vers 30 000 €",
+    "mountainLabel": "Montagne 3D : le chiffre d’affaires a gravi {pct} du chemin vers 28 000 €",
     "summit": "Sommet {amount}",
     "camp": "Camp {n} · {amount}",
     "office": {
@@ -1406,7 +1406,7 @@
       "revenue": "Chiffre d’affaires",
       "profit": "Bénéfice net",
       "cum": "Total à ce jour",
-      "pace": "Rythme vers le sommet des 30 000 €"
+      "pace": "Rythme vers le sommet des 28 000 €"
     },
     "min50": "Minimum 50 %",
     "noChannel": "Non défini",
@@ -2329,7 +2329,7 @@
       "blockers": "{count, plural, one {# blocage freine une équipe} other {# blocages freinent des équipes}}",
       "complaints": "{count, plural, one {# problème client est ouvert} other {# problèmes clients sont ouverts}}",
       "pace": "Il nous faut {amount} par semaine à partir de maintenant",
-      "subtitle": "Notre objectif : 30 000 € de ventes et 15 000 € de bénéfice d’ici juin 2027."
+      "subtitle": "Notre objectif : 28 000 € de ventes et 15 000 € de bénéfice d’ici juin 2027."
     },
     "camp": {
       "title": "Content de te revoir au camp, {name}",
@@ -2396,7 +2396,7 @@
     "needsYou": "Besoin de toi",
     "allDoneTitle": "Tout est fait ici.",
     "teamLabel": "Équipe",
-    "climbTitle": "Notre ascension vers 30 000 €",
+    "climbTitle": "Notre ascension vers 28 000 €",
     "campVisual": "Ton camp de base",
     "overviewTool": "Vue d'ensemble"
   },
@@ -2517,7 +2517,7 @@
     "dueToday": "À rendre aujourd’hui",
     "late": "En retard",
     "toSummit": "Vers le sommet",
-    "goalAria": "Notre ascension : {pct} % de l’objectif de 30 000 €",
+    "goalAria": "Notre ascension : {pct} % de l’objectif de 28 000 €",
     "daysLeft": "{count, plural, one {Plus qu’# jour} other {Plus que # jours}} · juin 2027",
     "photoCredit": "Bilbao la nuit — photo : Adrian Villa / Unsplash",
     "channels": {
@@ -2529,7 +2529,7 @@
       "Combien avons-nous vendu cette semaine ?",
       "Quelles tâches sont en retard ?",
       "Qui s'occupe du stand le jour J ?",
-      "Sommes-nous dans les temps pour les €30K ?",
+      "Sommes-nous dans les temps pour les €28K ?",
       "Qu'avons-nous décidé à la dernière réunion ?",
       "Quel canal rapporte le plus de ventes ?",
       "Que dois-je faire en premier aujourd'hui ?"
@@ -2677,7 +2677,7 @@
     "tasksDone": "Tâches terminées",
     "tasksDoneSub": "de toutes les tâches à ton nom",
     "teamGoal": "Objectif d’équipe",
-    "teamGoalSub": "de 30 000 € de ventes",
+    "teamGoalSub": "de 28 000 € de ventes",
     "sceneLabel": "Ton camp de base dans la montagne",
     "yourCamp": "Ton camp",
     "tapAreas": "Ouvre une zone depuis les onglets en dessous",

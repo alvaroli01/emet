@@ -1,6 +1,6 @@
 // Pure calculations for the Overview. No database or React here, so they can be unit-tested.
 
-export const GOAL = { revenue: 30000, profit: 15000, minMargin: 0.5, onTimeTarget: 0.85 } as const;
+export const GOAL = { revenue: 28000, profit: 15000, minMargin: 0.5, onTimeTarget: 0.85 } as const;
 export const START = "2026-10-13";         // emet started
 export const DEADLINE = "2027-06-30";      // end of June 2027
 

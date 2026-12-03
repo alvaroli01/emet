@@ -5,7 +5,7 @@ import * as THREE from "three";
 import { disposeScene } from "./dispose";
 
 /**
- * The signature 3D object: a topographic mountain. Altitude = revenue toward the €30K summit.
+ * The signature 3D object: a topographic mountain. Altitude = revenue toward the €28K summit.
  * Contour lines every €1K, a heavier index contour at each €5K camp, the climbed part washed in
  * glacier blue, and a trail spiralling to the summit with the team's marker on it.
  * Plain three.js (no React renderer) so it stays small; it only renders while on screen.
@@ -225,7 +225,7 @@ export default function Mountain({ progress, nextCampAt, labels, ariaLabel, vari
     // Summit flag
     const flagMat = new THREE.MeshBasicMaterial({ side: THREE.DoubleSide });
     const summit = pts[N].clone();
-    const bigCoinBase = summit.y + (variant === "money" ? 1.7 : 1.25); // money: clear of the €30,000 label under it
+    const bigCoinBase = summit.y + (variant === "money" ? 1.7 : 1.25); // money: clear of the €28,000 label under it
     const pole = new THREE.Mesh(new THREE.CylinderGeometry(0.012, 0.012, 0.6, 6), flagMat);
     pole.position.copy(summit).add(new THREE.Vector3(0, 0.3, 0));
     const flagShape = new THREE.Shape([new THREE.Vector2(0, 0), new THREE.Vector2(0.32, -0.09), new THREE.Vector2(0, -0.18)]);

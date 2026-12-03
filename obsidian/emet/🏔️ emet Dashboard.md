@@ -6,7 +6,7 @@ updated: 2026-11-10
 
 # 🏔️ emet
 
-> 15-person non-profit team at **LEINN Internacional**. Goal: **€30K revenue / €15K profit by June 2027** (so far €388) → [[Goal & Money]]
+> 15-person non-profit team at **LEINN Internacional**. Goal: **€28K revenue / €15K profit by June 2027** (so far €388) → [[Goal & Money]]
 > Live app: [emet HQ](https://emet-hq.vercel.app) · Source of truth: [GitHub repo](https://github.com/alvaroli01/emet)
 
 ## Pick a bubble

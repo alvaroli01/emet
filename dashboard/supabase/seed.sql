@@ -45,7 +45,7 @@ insert into public.profiles (full_name, email, is_admin) values
 -- KPI targets (null target = still TBD; each group can edit its own)
 insert into public.kpi_targets (group_id, role_title, metric, target, unit, period)
 select public.group_id_of(g), r, m, t, u, p from (values
-  ('team-leader',    'Team leader',          'Revenue',                          30000, '€',     'total'),
+  ('team-leader',    'Team leader',          'Revenue',                          28000, '€',     'total'),
   ('team-leader',    'Team leader',          'Profit',                           15000, '€',     'total'),
   ('team-leader',    'Team leader',          'On-time task rate',                   85, '%',     'total'),
   ('team-leader',    'Operations monitor',   'Group check-ins',                      5, 'count', 'day'),

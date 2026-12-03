@@ -14,7 +14,7 @@ export type Research = { notes: string; sources: Source[] };
 export const LANG: Record<string, string> = { en: "English", es: "Spanish", de: "German", fr: "French", fi: "Finnish", "pt-BR": "Brazilian Portuguese", ru: "Russian" };
 
 export const CONTEXT = `Team: emet, 15 university students (LEINN Internacional, Mondragon University, Spain), 5 groups (leaders, finance, customer, marketing, communications).
-Goal: €30,000 revenue and €15,000 profit by 30 June 2027 (about 8 months from October 2026), minimum 50% margin.
+Goal: €28,000 revenue and €15,000 profit by 30 June 2027 (about 8 months from October 2026), minimum 50% margin.
 Budget to start: €0 (they can reinvest profits). They can sell on campus, at events, online and via Instagram/TikTok. Nothing is decided yet.`;
 
 
@@ -73,13 +73,13 @@ Return JSON with exactly these keys:
   "strengths": ["3-5 items"],
   "weaknesses": ["3-5 items"],
   "risks": ["2-4 items incl. legal/permits if relevant"],
-  "numbers": {"price":"SHORT value only, e.g. €2.30 or €25/ticket","unit_cost":"SHORT value only, e.g. €0.65","margin":"SHORT, e.g. 65%","units_for_goal":"how many sales/tickets/clients to reach €30,000 revenue, with the arithmetic","assumptions":"what these numbers assume and how they were estimated"},
+  "numbers": {"price":"SHORT value only, e.g. €2.30 or €25/ticket","unit_cost":"SHORT value only, e.g. €0.65","margin":"SHORT, e.g. 65%","units_for_goal":"how many sales/tickets/clients to reach €28,000 revenue, with the arithmetic","assumptions":"what these numbers assume and how they were estimated"},
   "test_in_7_days": ["3-6 cheap concrete steps to validate it within a week with €0"],
   "variations": [{"title":"short name","pitch":"1-2 sentences","why_better":"what it fixes"} ... 3 items that make the idea stronger],
   "questions": ["2-4 questions the team must answer before committing"]
 }
 Criteria meaning: demand = enough paying customers near them now; margin = can keep ≥50%; startup_cost = can start with ~€0 (10 = free to start);
-time_to_cash = first sales within weeks (10 = this month); scale_to_goal = can realistically reach €30K by June 2027; team_fit = 15 students can run it beside classes; low_risk = 10 means very safe.` },
+time_to_cash = first sales within weeks (10 = this month); scale_to_goal = can realistically reach €28K by June 2027; team_fit = 15 students can run it beside classes; low_risk = 10 means very safe.` },
     ],
   });
   if (!("ok" in r)) return r;
