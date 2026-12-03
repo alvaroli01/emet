@@ -3369,6 +3369,9 @@
     "finished": "finished",
     "notYet": "not yet",
     "noneFiltered": "No tasks match these filters.",
+    "showDone": "Show finished tasks ({count})",
+    "hideDone": "Hide finished tasks",
+    "allDone": "All your tasks are finished.",
     "none": "No tasks here yet.",
     "status": {
       "todo": "To do",

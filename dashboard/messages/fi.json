@@ -3369,6 +3369,9 @@
     "finished": "valmis",
     "notYet": "ei vielä",
     "noneFiltered": "Mikään tehtävä ei vastaa suodattimia.",
+    "showDone": "Näytä valmiit tehtävät ({count})",
+    "hideDone": "Piilota valmiit tehtävät",
+    "allDone": "Kaikki tehtävät ovat valmiita.",
     "none": "Täällä ei ole vielä tehtäviä.",
     "status": {
       "todo": "Tekemättä",

@@ -1,6 +1,6 @@
 "use client";
 
-import { useMemo, useState } from "react";
+import { useEffect, useMemo, useState } from "react";
 import { useRouter } from "next/navigation";
 import { useLocale, useTranslations } from "next-intl";
 import { Calendar, Check, CheckSquare, Flag, Plus, Target, Pencil, X, Paperclip, Users } from "lucide-react";
@@ -46,6 +46,9 @@ export function TasksView({ tasks, boards, people, projects, goals, goalProgress
   const toast = useToast();
   const supabase = useMemo(() => createClient(), []);
   // My ticks from the list show at once; each is dropped as soon as the server's copy of my row changes
+  const [showDone, setShowDone] = useState(false);
+  useEffect(() => { try { setShowDone(localStorage.getItem("emet:tasks:showDone") === "1"); } catch {} }, []);
+  const toggleDone = () => { const v = !showDone; setShowDone(v); try { localStorage.setItem("emet:tasks:showDone", v ? "1" : "0"); } catch {} };
   const [ticks, setTicks] = useState<Record<string, { base: string | null; value: string | null }>>({});
   const live = useMemo(() => tasks.map((x) => {
     const k = ticks[x.id];
@@ -96,6 +99,10 @@ export function TasksView({ tasks, boards, people, projects, goals, goalProgress
     return true;
   });
   const shown = sortTasks(filterTasks(inView, boardById, st, filters), st);
+  // Ticked tasks (done, or ticked by me) go last and stay hidden unless I chose to see them; the choice is remembered on this device
+  const ticked = (x: Task) => st(x) === "done" || !!x.people.find((p) => p.user_id === viewer.meId)?.done_at;
+  const openOnes = shown.filter((x) => !ticked(x)), doneOnes = shown.filter(ticked);
+  const list = showDone ? [...openOnes, ...doneOnes] : openOnes;
   // Where "New task" puts it
   const newBoard = view === "project" ? projectBoard : general;
   const mayAdd = !!newBoard && canAdd(viewer, newBoard, newBoard.project_id ? projectById.get(newBoard.project_id) : undefined);
@@ -172,7 +179,7 @@ export function TasksView({ tasks, boards, people, projects, goals, goalProgress
       </div>
 
       <ul className="panel divide-y divide-line">
-        {shown.map((x) => {
+        {list.map((x) => {
           const s = st(x), late = isOverdue(x, s), b = boardById.get(x.board_id);
           const me = x.people.find((p) => p.user_id === viewer.meId);
           const done = x.people.filter((p) => p.done_at).length, items = x.checklist.filter((i) => i.done).length;
@@ -215,7 +222,13 @@ export function TasksView({ tasks, boards, people, projects, goals, goalProgress
           );
         })}
         {!shown.length && <li className="px-4 py-10 text-center text-sm text-muted">{active ? t("noneFiltered") : t("none")}</li>}
+        {!!shown.length && !list.length && <li className="px-4 py-10 text-center text-sm text-muted">{t("allDone")}</li>}
       </ul>
+      {!!doneOnes.length && (
+        <button onClick={toggleDone} aria-expanded={showDone} className="mx-auto flex min-h-10 items-center rounded-full bg-surface-2 px-4 text-sm font-medium text-muted ring-1 ring-line hover:text-ink">
+          {showDone ? t("hideDone") : t("showDone", { count: doneOnes.length })}
+        </button>
+      )}
 
       {view === "mine" && mine}
 

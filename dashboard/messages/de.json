@@ -3369,6 +3369,9 @@
     "finished": "fertig",
     "notYet": "noch nicht",
     "noneFiltered": "Keine Aufgabe passt zu diesen Filtern.",
+    "showDone": "Erledigte Aufgaben zeigen ({count})",
+    "hideDone": "Erledigte Aufgaben ausblenden",
+    "allDone": "Alle Aufgaben sind erledigt.",
     "none": "Hier gibt es noch keine Aufgaben.",
     "status": {
       "todo": "Zu tun",

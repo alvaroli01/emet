@@ -3369,6 +3369,9 @@
     "finished": "fini",
     "notYet": "pas encore",
     "noneFiltered": "Aucune tâche ne correspond à ces filtres.",
+    "showDone": "Voir les tâches terminées ({count})",
+    "hideDone": "Masquer les tâches terminées",
+    "allDone": "Toutes les tâches sont terminées.",
     "none": "Pas encore de tâches ici.",
     "status": {
       "todo": "À faire",
